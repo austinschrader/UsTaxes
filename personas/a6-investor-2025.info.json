@@ -1,0 +1,70 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Sam",
+      "lastName": "Okafor",
+      "ssid": "987654334",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1983-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "6 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Librarian",
+      "income": 70000,
+      "medicareIncome": 70000,
+      "fedWithholding": 8000,
+      "ssWages": 70000,
+      "ssWithholding": 4340,
+      "medicareWithholding": 1015,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 70000,
+      "stateWithholding": 5000
+    }
+  ],
+  "f1099s": [
+    {
+      "payer": "Bench Bank",
+      "type": "INT",
+      "personRole": "PRIMARY",
+      "form": {
+        "income": 2400
+      }
+    },
+    {
+      "payer": "Bench Brokerage",
+      "type": "DIV",
+      "personRole": "PRIMARY",
+      "form": {
+        "dividends": 6000,
+        "qualifiedDividends": 4500,
+        "totalCapitalGainsDistributions": 3000
+      }
+    }
+  ],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
