@@ -216,7 +216,8 @@ export default class ScheduleEIC extends F1040Attachment {
     if (income < 1) {
       return 0
     }
-    return Math.round(Math.round(income) / 50) * 50 + 25
+    // oracle-harness patch: FLOOR to the Pub 596 $50 row (see Y2024)
+    return Math.floor(Math.round(income) / 50) * 50 + 25
   }
 
   /**

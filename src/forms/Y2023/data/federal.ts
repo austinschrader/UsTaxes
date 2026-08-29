@@ -242,13 +242,17 @@ export const amt = {
     filingStatus: FilingStatus,
     income: number
   ): number | undefined => {
+    // oracle-harness patch: upstream switch had no HOH/W cases (phantom
+    // AMT for every HoH filer — exemption fell through to undefined -> 0).
     switch (filingStatus) {
       case FilingStatus.S:
+      case FilingStatus.HOH:
         if (income <= 578150) {
           return 81300
         }
         break
       case FilingStatus.MFJ:
+      case FilingStatus.W:
         if (income <= 1156300) {
           return 126500
         }
@@ -272,7 +276,8 @@ export const amt = {
 
 // https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables#EITC%20Tables
 // line 11 caps based on step one in instructions
-const line11Caps = [17640, 46450, 52918, 56838]
+// oracle-harness patch: 1-child completion is 46,560 (3,995/15.98% + 21,560); 46,450 was a typo
+const line11Caps = [17640, 46560, 52918, 56838]
 const line11MfjCaps = [24210, 53120, 59478, 63398]
 
 type Point = [number, number]

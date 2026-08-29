@@ -1,0 +1,65 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Jamie",
+      "lastName": "Rowan",
+      "ssid": "987654338",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1983-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "7 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Architect",
+      "income": 88000,
+      "medicareIncome": 88000,
+      "fedWithholding": 11000,
+      "ssWages": 88000,
+      "ssWithholding": 5456,
+      "medicareWithholding": 1276,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 88000,
+      "stateWithholding": 7500
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": [],
+  "itemizedDeductions": {
+    "medicalAndDental": 0,
+    "stateAndLocalTaxes": 9000,
+    "isSalesTax": false,
+    "stateAndLocalRealEstateTaxes": 4000,
+    "stateAndLocalPropertyTaxes": 0,
+    "interest8a": 11000,
+    "interest8b": 0,
+    "interest8c": 0,
+    "interest8d": 0,
+    "investmentInterest": 0,
+    "charityCashCheck": 3500,
+    "charityOther": 0
+  }
+}
