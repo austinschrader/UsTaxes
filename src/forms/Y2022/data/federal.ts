@@ -242,21 +242,27 @@ export const amt = {
     filingStatus: FilingStatus,
     income: number
   ): number | undefined => {
+    // oracle-harness patch: upstream switch had no HOH/W cases (phantom
+    // AMT for every HoH filer — exemption fell through to undefined -> 0)
+    // and the MFS case had a 10x threshold typo (5,399,900) with an else
+    // branch that never phased out. 2022 values per Rev. Proc. 2021-45:
+    // S/HOH 75,900 <= 539,900; MFJ/W 118,100 <= 1,079,800;
+    // MFS 59,050 <= 539,900.
     switch (filingStatus) {
       case FilingStatus.S:
+      case FilingStatus.HOH:
         if (income <= 539900) {
           return 75900
         }
         break
       case FilingStatus.MFJ:
+      case FilingStatus.W:
         if (income <= 1079800) {
           return 118100
         }
         break
       case FilingStatus.MFS:
-        if (income <= 5399900) {
-          return 59050
-        } else {
+        if (income <= 539900) {
           return 59050
         }
     }
@@ -291,34 +297,37 @@ const toPieceWise = (points: Point[]): Piecewise =>
       f: linear((y2 - y1) / (x2 - x1), y1 - (x1 * (y2 - y1)) / (x2 - x1))
     }))
 
-// These points are taken directly from IRS publication
-// IRS Rev. Proc. 2019-44 for tax year 2020
-// https://www.irs.gov/pub/irs-drop/rp-19-44.pdf
+// oracle-harness patch: this file shipped with the TY2020 (Rev. Proc.
+// 2019-44) formula points under correct TY2022 line-11 caps — the same
+// stale-copy bug as Y2024 (which ran TY2023 formulas). Points below are
+// TY2022 per Rev. Proc. 2021-45: earned-income amount / max credit /
+// phaseout threshold / completed phaseout for 0-3 children.
+// https://www.irs.gov/pub/irs-drop/rp-21-45.pdf
 const unmarriedFormulas: Piecewise[] = (() => {
   const points: Point[][] = [
     [
       [0, 0],
-      [7030, 538],
-      [8790, 3584],
-      [15820, 0]
+      [7320, 560],
+      [9160, 560],
+      [16480, 0]
     ], // 0
     [
       [0, 0],
-      [10540, 3584],
-      [19330, 3584],
-      [41756, 0]
+      [10980, 3733],
+      [20130, 3733],
+      [43492, 0]
     ], // 1
     [
       [0, 0],
-      [14800, 5920],
-      [19330, 5920],
-      [47440, 0]
+      [15410, 6164],
+      [20130, 6164],
+      [49399, 0]
     ], // 2
     [
       [0, 0],
-      [14800, 6660],
-      [19330, 6660],
-      [50954, 0]
+      [15410, 6935],
+      [20130, 6935],
+      [53057, 0]
     ] // 3 or more
   ]
   return points.map((ps: Point[]) => toPieceWise(ps))
@@ -328,27 +337,27 @@ const marriedFormulas: Piecewise[] = (() => {
   const points: Point[][] = [
     [
       [0, 0],
-      [7030, 538],
-      [14680, 3584],
-      [21710, 0]
+      [7320, 560],
+      [15290, 560],
+      [22610, 0]
     ], // 0
     [
       [0, 0],
-      [10540, 3584],
-      [25220, 3584],
-      [47646, 0]
+      [10980, 3733],
+      [26260, 3733],
+      [49622, 0]
     ], // 1
     [
       [0, 0],
-      [14800, 5920],
-      [25220, 5920],
-      [53330, 0]
+      [15410, 6164],
+      [26260, 6164],
+      [55529, 0]
     ], // 2
     [
       [0, 0],
-      [14800, 6660],
-      [25220, 6660],
-      [56844, 0]
+      [15410, 6935],
+      [26260, 6935],
+      [59187, 0]
     ] // 3 or more
   ]
   return points.map((ps) => toPieceWise(ps))

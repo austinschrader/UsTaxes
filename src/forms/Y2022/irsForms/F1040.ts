@@ -120,6 +120,8 @@ export default class F1040 extends F1040Base {
     this.scheduleD = new ScheduleD(this)
     this.scheduleE = new ScheduleE(this)
     this.scheduleEIC = new ScheduleEIC(this)
+    // oracle-harness patch: scheduleC was declared but never instantiated
+    this.scheduleC = new ScheduleC(this)
     this.scheduleSE = new ScheduleSE(this)
 
     this.schedule1 = new Schedule1(this)
@@ -188,6 +190,7 @@ export default class F1040 extends F1040Base {
     const res1: (F1040Attachment | undefined)[] = [
       this.scheduleA,
       this.scheduleB,
+      this.scheduleC,
       this.scheduleD,
       this.scheduleE,
       this.scheduleSE,
