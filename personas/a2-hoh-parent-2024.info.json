@@ -7,7 +7,7 @@
       "ssid": "987654335",
       "role": "PRIMARY",
       "isBlind": false,
-      "dateOfBirth": "1993-08-11",
+      "dateOfBirth": "1993-06-15",
       "isTaxpayerDependent": false,
       "address": {
         "address": "3 Bench Way",
@@ -23,9 +23,12 @@
         "ssid": "987654336",
         "role": "DEPENDENT",
         "isBlind": false,
-        "dateOfBirth": "2016-04-03",
+        "dateOfBirth": "2016-06-15",
         "relationship": "Daughter",
-        "qualifyingInfo": { "numberOfMonths": 12, "isStudent": false }
+        "qualifyingInfo": {
+          "numberOfMonths": 12,
+          "isStudent": false
+        }
       }
     ]
   },
@@ -51,7 +54,11 @@
   "f1098es": [],
   "f3921s": [],
   "scheduleK1Form1065s": [],
-  "stateResidencies": [{ "state": "OR" }],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
   "healthSavingsAccounts": [],
   "credits": [],
   "individualRetirementArrangements": []

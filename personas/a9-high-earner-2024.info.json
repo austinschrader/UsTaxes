@@ -7,7 +7,7 @@
       "ssid": "987654331",
       "role": "PRIMARY",
       "isBlind": false,
-      "dateOfBirth": "1979-11-05",
+      "dateOfBirth": "1979-06-15",
       "isTaxpayerDependent": false,
       "address": {
         "address": "9 Bench Way",
@@ -38,7 +38,9 @@
       "payer": "Bench Bank",
       "type": "INT",
       "personRole": "PRIMARY",
-      "form": { "income": 8000 }
+      "form": {
+        "income": 8000
+      }
     },
     {
       "payer": "Bench Brokerage",
@@ -57,7 +59,11 @@
   "f1098es": [],
   "f3921s": [],
   "scheduleK1Form1065s": [],
-  "stateResidencies": [{ "state": "OR" }],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
   "healthSavingsAccounts": [],
   "credits": [],
   "individualRetirementArrangements": []

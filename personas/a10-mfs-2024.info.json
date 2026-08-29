@@ -7,7 +7,7 @@
       "ssid": "987654332",
       "role": "PRIMARY",
       "isBlind": false,
-      "dateOfBirth": "1990-07-18",
+      "dateOfBirth": "1990-06-15",
       "isTaxpayerDependent": false,
       "address": {
         "address": "10 Bench Way",
@@ -22,7 +22,7 @@
       "ssid": "987654333",
       "role": "SPOUSE",
       "isBlind": false,
-      "dateOfBirth": "1991-02-09",
+      "dateOfBirth": "1991-06-15",
       "isTaxpayerDependent": false
     },
     "dependents": []
@@ -60,7 +60,11 @@
   "f1098es": [],
   "f3921s": [],
   "scheduleK1Form1065s": [],
-  "stateResidencies": [{ "state": "OR" }],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
   "healthSavingsAccounts": [],
   "credits": [],
   "individualRetirementArrangements": []

@@ -7,7 +7,7 @@
       "ssid": "987654337",
       "role": "PRIMARY",
       "isBlind": false,
-      "dateOfBirth": "1957-05-14",
+      "dateOfBirth": "1957-06-15",
       "isTaxpayerDependent": false,
       "address": {
         "address": "4 Bench Way",
@@ -21,12 +21,6 @@
   "w2s": [],
   "f1099s": [
     {
-      "payer": "Social Security Administration",
-      "type": "SSA",
-      "personRole": "PRIMARY",
-      "form": { "netBenefits": 28000, "federalIncomeTaxWithheld": 0 }
-    },
-    {
       "payer": "Bench Pension Trust",
       "type": "R",
       "personRole": "PRIMARY",
@@ -36,6 +30,15 @@
         "federalIncomeTaxWithheld": 2500,
         "planType": "Pension"
       }
+    },
+    {
+      "payer": "Social Security Administration",
+      "type": "SSA",
+      "personRole": "PRIMARY",
+      "form": {
+        "netBenefits": 28000,
+        "federalIncomeTaxWithheld": 0
+      }
     }
   ],
   "estimatedTaxes": [],
@@ -44,7 +47,11 @@
   "f1098es": [],
   "f3921s": [],
   "scheduleK1Form1065s": [],
-  "stateResidencies": [{ "state": "OR" }],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
   "healthSavingsAccounts": [],
   "credits": [],
   "individualRetirementArrangements": []

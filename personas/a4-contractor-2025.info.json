@@ -7,7 +7,7 @@
       "ssid": "987654330",
       "role": "PRIMARY",
       "isBlind": false,
-      "dateOfBirth": "1985-03-22",
+      "dateOfBirth": "1985-06-15",
       "isTaxpayerDependent": false,
       "address": {
         "address": "2 Bench Way",
@@ -20,6 +20,20 @@
   },
   "w2s": [],
   "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": [],
   "selfEmployedIncome": [
     {
       "businessName": "Vega Consulting",
@@ -27,15 +41,5 @@
       "grossReceipts": 215000,
       "expenses": 0
     }
-  ],
-  "estimatedTaxes": [],
-  "realEstate": [],
-  "questions": {},
-  "f1098es": [],
-  "f3921s": [],
-  "scheduleK1Form1065s": [],
-  "stateResidencies": [{ "state": "OR" }],
-  "healthSavingsAccounts": [],
-  "credits": [],
-  "individualRetirementArrangements": []
+  ]
 }
