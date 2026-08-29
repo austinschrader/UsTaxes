@@ -1,0 +1,147 @@
+/**
+ * Oracle runner — computes a full federal return for one persona and dumps
+ * every form's line values as JSON on stdout.
+ *
+ * Part of the intent-os oracle bench (see intent-os
+ * docs/planning/ORACLE_HARNESS.md): a neutral persona spec is adapted into
+ * the `Information` shape this repo defines, this script runs the year's
+ * pure `create1040`, and the caller translates the emitted lines into a
+ * FiledReturnLines-shaped answer key. This file lives on the local
+ * `oracle-harness` branch of the ustaxes clone; it drives the ustaxes
+ * engine and never reimplements it.
+ *
+ * Usage:
+ *   npx ts-node -r tsconfig-paths/register scripts/oracle.ts \
+ *       <persona.info.json> <year 2020-2025> > out.oracle.json
+ *
+ * Input: an `Information<string>` JSON (dates as ISO strings — the same
+ * serialization the app's save files use). Output shape:
+ *   { ustaxes_commit, year, status: "ok"|"refused",
+ *     errors: [...], forms: { f1040: { "1": 85000, ... }, ... } }
+ *
+ * A "refused" run (their validator returned Left) is a finding, not a
+ * failure: the persona is reported with the errors and exit code 0 so the
+ * bench can log it.
+ */
+import { readFileSync } from 'fs'
+import { execSync } from 'child_process'
+
+import { Information, Asset } from 'ustaxes/core/data'
+import { isLeft } from 'ustaxes/core/util'
+import Form from 'ustaxes/core/irsForms/Form'
+import { stringToDateInfo } from 'ustaxes/redux/data'
+
+import { create1040 as create1040For2020 } from 'ustaxes/forms/Y2020/irsForms/Main'
+import { create1040 as create1040For2021 } from 'ustaxes/forms/Y2021/irsForms/Main'
+import { create1040 as create1040For2022 } from 'ustaxes/forms/Y2022/irsForms/Main'
+import { create1040 as create1040For2023 } from 'ustaxes/forms/Y2023/irsForms/Main'
+import { create1040 as create1040For2024 } from 'ustaxes/forms/Y2024/irsForms/Main'
+import { create1040 as create1040For2025 } from 'ustaxes/forms/Y2025/irsForms/Main'
+
+const creators: Record<
+  string,
+  (info: Information, assets: Asset<Date>[]) => unknown
+> = {
+  '2020': create1040For2020,
+  '2021': create1040For2021,
+  '2022': create1040For2022,
+  '2023': create1040For2023,
+  '2024': create1040For2024,
+  '2025': create1040For2025
+}
+
+const [, , personaPath, year] = process.argv
+if (!personaPath || !(year in creators)) {
+  process.stderr.write(
+    'usage: oracle.ts <persona.info.json> <year 2020-2025>\n'
+  )
+  process.exit(2)
+}
+
+// Line methods are zero-arg methods named like l1, l8b, l16a. Walk the
+// prototype chain so methods inherited from base classes are included.
+const LINE_RE = /^l(\d+[a-z]{0,2})$/
+
+const extractLines = (form: Form): Record<string, number | string | boolean> => {
+  const lines: Record<string, number | string | boolean> = {}
+  const names = new Set<string>()
+  let proto = Object.getPrototypeOf(form) as object | null
+  while (proto !== null && proto !== Object.prototype) {
+    Object.getOwnPropertyNames(proto).forEach((n) => names.add(n))
+    proto = Object.getPrototypeOf(proto)
+  }
+  // Arrow-function line methods are instance properties, not prototype ones.
+  Object.getOwnPropertyNames(form).forEach((n) => names.add(n))
+
+  Array.from(names)
+    .sort()
+    .forEach((name) => {
+      const m = LINE_RE.exec(name)
+      if (m === null) return
+      const member = (form as unknown as Record<string, unknown>)[name]
+      if (typeof member !== 'function' || member.length > 0) return
+      try {
+        const v = (member as () => unknown).call(form)
+        if (typeof v === 'number' && Number.isFinite(v)) {
+          // Dollars, rounded to cents — grading happens at whole dollars
+          // on the intent-os side; keep precision here.
+          lines[m[1]] = Math.round(v * 100) / 100
+        } else if (typeof v === 'string' && v !== '') {
+          lines[m[1]] = v
+        } else if (typeof v === 'boolean') {
+          lines[m[1]] = v
+        }
+        // undefined / arrays (MatrixRows) / objects are asserted by other
+        // lines or are per-column detail; skip rather than guess.
+      } catch {
+        // A line whose inputs this persona lacks may throw; that line
+        // simply is not asserted by the oracle.
+      }
+    })
+  return lines
+}
+
+const raw = JSON.parse(readFileSync(personaPath, 'utf8')) as Information<string>
+const info = stringToDateInfo(raw)
+
+let commit = 'unknown'
+try {
+  commit = execSync('git rev-parse HEAD', { cwd: __dirname })
+    .toString()
+    .trim()
+} catch {
+  /* leave unknown */
+}
+
+const result = creators[year](info, []) as
+  | { _tag: 'left'; left: unknown[] }
+  | { _tag: 'right'; right: [Form, Form[]] }
+
+if (isLeft(result as never)) {
+  const errors = (result as { left: unknown[] }).left
+  process.stdout.write(
+    JSON.stringify(
+      { ustaxes_commit: commit, year, status: 'refused', errors, forms: {} },
+      null,
+      1
+    )
+  )
+  process.exit(0)
+}
+
+const [f1040, schedules] = (result as { right: [Form, Form[]] }).right
+const allForms = [f1040, ...schedules.filter((f) => f !== f1040)]
+
+const forms: Record<string, Record<string, number | string | boolean>> = {}
+allForms.forEach((f) => {
+  const lines = extractLines(f)
+  if (Object.keys(lines).length > 0) forms[f.tag] = lines
+})
+
+process.stdout.write(
+  JSON.stringify(
+    { ustaxes_commit: commit, year, status: 'ok', errors: [], forms },
+    null,
+    1
+  )
+)
