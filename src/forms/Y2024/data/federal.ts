@@ -243,20 +243,26 @@ export const amt = {
     filingStatus: FilingStatus,
     income: number
   ): number | undefined => {
+    // oracle-harness patch: upstream switch had no HOH/W cases (phantom
+    // AMT for every HoH filer — exemption fell through to undefined -> 0)
+    // and the MFS branch compared income to the exemption amount with a
+    // stale figure. 2024 values per Rev. Proc. 2023-34 / i6251.
     switch (filingStatus) {
       case FilingStatus.S:
+      case FilingStatus.HOH:
         if (income <= 609350) {
           return 85700
         }
         break
       case FilingStatus.MFJ:
+      case FilingStatus.W:
         if (income <= 1218700) {
           return 133300
         }
         break
       case FilingStatus.MFS:
-        if (income <= 66650) {
-          return 63250
+        if (income <= 609350) {
+          return 66650
         }
     }
     // TODO: Handle "Exemption Worksheet"
@@ -292,33 +298,38 @@ const toPieceWise = (points: Point[]): Piecewise =>
     }))
 
 // These points are taken directly from IRS publication
-// IRS Rev. Proc. 2022-38 for tax year 2023
-// https://www.irs.gov/pub/irs-drop/rp-22-38.pdf
+// IRS Rev. Proc. 2023-34 for tax year 2024
+// https://www.irs.gov/pub/irs-drop/rp-23-34.pdf
+// oracle-harness patch: upstream Y2024 carried the TY2023 (Rev. Proc.
+// 2022-38) phase-in/plateau points against TY2024 completion caps —
+// internally inconsistent. Points here are the 2024 earned-income
+// amounts / max credits / phaseout thresholds; the zero points equal
+// line11Caps / line11MfjCaps above.
 const unmarriedFormulas: Piecewise[] = (() => {
   const points: Point[][] = [
     [
       [0, 0],
-      [7840, 600],
-      [9800, 600],
-      [17640, 0]
+      [8260, 632],
+      [10330, 632],
+      [18591, 0]
     ], // 0
     [
       [0, 0],
-      [11750, 3995],
-      [21560, 3995],
-      [46560, 0]
+      [12390, 4213],
+      [22720, 4213],
+      [49084, 0]
     ], // 1
     [
       [0, 0],
-      [16510, 6604],
-      [21560, 6604],
-      [52918, 0]
+      [17400, 6960],
+      [22720, 6960],
+      [55768, 0]
     ], // 2
     [
       [0, 0],
-      [16510, 7430],
-      [21560, 7430],
-      [56838, 0]
+      [17400, 7830],
+      [22720, 7830],
+      [59899, 0]
     ] // 3 or more
   ]
   return points.map((ps: Point[]) => toPieceWise(ps))
@@ -328,27 +339,27 @@ const marriedFormulas: Piecewise[] = (() => {
   const points: Point[][] = [
     [
       [0, 0],
-      [7840, 600],
-      [16370, 3995],
-      [24210, 0]
+      [8260, 632],
+      [17250, 632],
+      [25511, 0]
     ], // 0
     [
       [0, 0],
-      [11750, 3995],
-      [28120, 3995],
-      [53120, 0]
+      [12390, 4213],
+      [29640, 4213],
+      [56004, 0]
     ], // 1
     [
       [0, 0],
-      [16510, 6604],
-      [28120, 6604],
-      [59478, 0]
+      [17400, 6960],
+      [29640, 6960],
+      [62688, 0]
     ], // 2
     [
       [0, 0],
-      [16510, 7430],
-      [28120, 7430],
-      [63398, 0]
+      [17400, 7830],
+      [29640, 7830],
+      [66819, 0]
     ] // 3 or more
   ]
   return points.map((ps) => toPieceWise(ps))
@@ -376,7 +387,8 @@ export const EIC: EICDef = {
     [FilingStatus.MFS]: undefined,
     [FilingStatus.MFJ]: line11MfjCaps
   },
-  maxInvestmentIncome: 11000,
+  // oracle-harness patch: 2024 limit per Rev. Proc. 2023-34 (was 2023's 11000)
+  maxInvestmentIncome: 11600,
   formulas: {
     [FilingStatus.S]: unmarriedFormulas,
     [FilingStatus.W]: unmarriedFormulas,

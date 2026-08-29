@@ -177,7 +177,9 @@ export default class Schedule8812 extends F1040Attachment {
     const l16a = Math.max(0, this.l12() - this.l14())
     const l16bdeps = this.l4()
 
-    const l16b = l16bdeps * 1600
+    // oracle-harness patch: 2024 refundable ACTC max is $1,700 per child
+    // (Rev. Proc. 2023-34); 1600 was the 2023 figure.
+    const l16b = l16bdeps * 1700
 
     const l17 = Math.min(l16a, l16b)
     const l18a = this.earnedIncomeWorksheet()
