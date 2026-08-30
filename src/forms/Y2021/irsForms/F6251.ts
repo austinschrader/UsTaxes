@@ -179,21 +179,25 @@ export default class F6251 extends F1040Attachment {
 
   l5 = (additionalAmount = 0): number | undefined => {
     const l4 = this.l4(additionalAmount) ?? 0
+    // oracle-harness patch: upstream switch had no HOH/W cases (phantom
+    // AMT for every HoH filer — exemption fell through to undefined -> 0)
+    // and MFS had an else branch returning the full exemption above the
+    // phase-out threshold. TY2021 values per Rev. Proc. 2020-45.
     switch (this.f1040.info.taxPayer.filingStatus) {
       case FilingStatus.S:
+      case FilingStatus.HOH:
         if (l4 <= 523600) {
           return 73600
         }
         break
       case FilingStatus.MFJ:
+      case FilingStatus.W:
         if (l4 <= 1047200) {
           return 114600
         }
         break
       case FilingStatus.MFS:
         if (l4 <= 523600) {
-          return 57300
-        } else {
           return 57300
         }
         break

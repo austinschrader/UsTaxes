@@ -1,0 +1,70 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Morgan",
+      "lastName": "Ashford",
+      "ssid": "987654331",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1976-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "9 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Engineering Director",
+      "income": 250000,
+      "medicareIncome": 250000,
+      "fedWithholding": 60000,
+      "ssWages": 142800,
+      "ssWithholding": 8853.6,
+      "medicareWithholding": 4075,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 250000,
+      "stateWithholding": 20000
+    }
+  ],
+  "f1099s": [
+    {
+      "payer": "Bench Bank",
+      "type": "INT",
+      "personRole": "PRIMARY",
+      "form": {
+        "income": 8000
+      }
+    },
+    {
+      "payer": "Bench Brokerage",
+      "type": "DIV",
+      "personRole": "PRIMARY",
+      "form": {
+        "dividends": 12000,
+        "qualifiedDividends": 10000,
+        "totalCapitalGainsDistributions": 5000
+      }
+    }
+  ],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

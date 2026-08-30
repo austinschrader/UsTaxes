@@ -216,7 +216,10 @@ export default class ScheduleEIC extends F1040Attachment {
     if (income < 1) {
       return 0
     }
-    return Math.round(Math.round(income) / 50) * 50 + 25
+    // oracle-harness patch: the Pub 596 table row is [n*50, n*50+50) and
+    // taxes its midpoint — FLOOR to the row, not round-to-nearest (the
+    // fifth per-year copy of the same bug).
+    return Math.floor(Math.round(income) / 50) * 50 + 25
   }
 
   /**

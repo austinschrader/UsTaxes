@@ -235,8 +235,10 @@ export const healthSavingsAccounts = {
 }
 
 // line 11 caps based on step one in instructions
+// oracle-harness patch: MFJ 0-child cap is 27,380 (17,550 + 1,502/15.3%);
+// 27,830 was a transposition typo
 const line11Caps = [21430, 42158, 47915, 51464]
-const line11MfjCaps = [27830, 48108, 53865, 57414]
+const line11MfjCaps = [27380, 48108, 53865, 57414]
 
 type Point = [number, number]
 
@@ -252,34 +254,37 @@ const toPieceWise = (points: Point[]): Piecewise =>
       f: linear((y2 - y1) / (x2 - x1), y1 - (x1 * (y2 - y1)) / (x2 - x1))
     }))
 
-// These points are taken directly from IRS publication
-// IRS Rev. Proc. 2019-44 for tax year 2020
-// https://www.irs.gov/pub/irs-drop/rp-19-44.pdf
+// oracle-harness patch: the file shipped TY2020 (Rev. Proc. 2019-44)
+// piecewise points under correct TY2021 line-11 caps — the same
+// stale-copy bug as Y2022/Y2024 (and the 0-child row carried the 1-child
+// max as its knee). TY2021 points per Rev. Proc. 2020-45 as modified by
+// ARPA §9621: childless rate 15.3%, max 1,502, phaseout from
+// 11,610/17,550; kid rows unchanged by ARPA.
 const unmarriedFormulas: Piecewise[] = (() => {
   const points: Point[][] = [
     [
       [0, 0],
-      [7030, 538],
-      [8790, 3584],
-      [15820, 0]
+      [9820, 1502],
+      [11610, 1502],
+      [21430, 0]
     ], // 0
     [
       [0, 0],
-      [10540, 3584],
-      [19330, 3584],
-      [41756, 0]
+      [10640, 3618],
+      [19520, 3618],
+      [42158, 0]
     ], // 1
     [
       [0, 0],
-      [14800, 5920],
-      [19330, 5920],
-      [47440, 0]
+      [14950, 5980],
+      [19520, 5980],
+      [47915, 0]
     ], // 2
     [
       [0, 0],
-      [14800, 6660],
-      [19330, 6660],
-      [50954, 0]
+      [14950, 6728],
+      [19520, 6728],
+      [51464, 0]
     ] // 3 or more
   ]
   return points.map((ps: Point[]) => toPieceWise(ps))
@@ -289,27 +294,27 @@ const marriedFormulas: Piecewise[] = (() => {
   const points: Point[][] = [
     [
       [0, 0],
-      [7030, 538],
-      [14680, 3584],
-      [21710, 0]
+      [9820, 1502],
+      [17550, 1502],
+      [27380, 0]
     ], // 0
     [
       [0, 0],
-      [10540, 3584],
-      [25220, 3584],
-      [47646, 0]
+      [10640, 3618],
+      [25470, 3618],
+      [48108, 0]
     ], // 1
     [
       [0, 0],
-      [14800, 5920],
-      [25220, 5920],
-      [53330, 0]
+      [14950, 5980],
+      [25470, 5980],
+      [53865, 0]
     ], // 2
     [
       [0, 0],
-      [14800, 6660],
-      [25220, 6660],
-      [56844, 0]
+      [14950, 6728],
+      [25470, 6728],
+      [57414, 0]
     ] // 3 or more
   ]
   return points.map((ps) => toPieceWise(ps))

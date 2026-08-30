@@ -1,0 +1,71 @@
+{
+  "taxPayer": {
+    "filingStatus": "MFS",
+    "primaryPerson": {
+      "firstName": "Dana",
+      "lastName": "Whitfield",
+      "ssid": "987654332",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1987-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "10 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "spouse": {
+      "firstName": "Jesse",
+      "lastName": "Whitfield",
+      "ssid": "987654333",
+      "role": "SPOUSE",
+      "isBlind": false,
+      "dateOfBirth": "1988-06-15",
+      "isTaxpayerDependent": false
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Registered Nurse",
+      "income": 95000,
+      "medicareIncome": 95000,
+      "fedWithholding": 13000,
+      "ssWages": 95000,
+      "ssWithholding": 5890,
+      "medicareWithholding": 1377.5,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 95000,
+      "stateWithholding": 7000
+    }
+  ],
+  "f1099s": [
+    {
+      "payer": "Bench Brokerage",
+      "type": "DIV",
+      "personRole": "PRIMARY",
+      "form": {
+        "dividends": 2000,
+        "qualifiedDividends": 2000,
+        "totalCapitalGainsDistributions": 0
+      }
+    }
+  ],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
