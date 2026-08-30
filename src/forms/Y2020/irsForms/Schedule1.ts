@@ -26,7 +26,11 @@ export default class Schedule1 extends F1040Attachment {
   l2b = (): number | undefined => undefined
   l3 = (): number | undefined => undefined
   l4 = (): number | undefined => undefined
-  l5 = (): number | undefined => this.scheduleE?.l41()
+  // oracle-harness patch: this class's own `scheduleE` was declared but
+  // never assigned (the declared-never-instantiated class again, on
+  // Schedule 1) — rental income computed on the F1040's ScheduleE and
+  // never reached Schedule 1 line 5
+  l5 = (): number | undefined => this.f1040.scheduleE.l41()
   l6 = (): number | undefined => undefined
   l7 = (): number | undefined => undefined
   l8 = (): number => {

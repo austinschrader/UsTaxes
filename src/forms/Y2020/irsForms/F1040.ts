@@ -113,6 +113,9 @@ export default class F1040 extends F1040Base {
     this.scheduleD = new ScheduleD(this)
     this.scheduleE = new ScheduleE(this)
     this.scheduleEIC = new ScheduleEIC(this)
+    // oracle-harness patch: scheduleC was declared but never instantiated
+    // (same bug as Y2021-Y2025; the Y2020 ScheduleC is still a stub)
+    this.scheduleC = new ScheduleC(this)
 
     this.schedule1 = new Schedule1(this)
     this.schedule2 = new Schedule2(this)
@@ -161,6 +164,7 @@ export default class F1040 extends F1040Base {
     const res1: (F1040Attachment | undefined)[] = [
       this.scheduleA,
       this.scheduleB,
+      this.scheduleC,
       this.scheduleD,
       this.scheduleE,
       this.scheduleR,
@@ -225,16 +229,42 @@ export default class F1040 extends F1040Base {
 
   standardDeduction = (): number | undefined => {
     const filingStatus = this.info.taxPayer.filingStatus
+
+    // oracle-harness patch: backport of the Y2021 allowance-indexed shape —
+    // the Y2020 copy always took deductions[0], so the age-65/blindness
+    // additional standard deduction never applied. TY2020 additional per
+    // Rev. Proc. 2019-44: 1,650 single/HoH, 1,300 married-per-allowance.
+    const allowances = [
+      this.bornBeforeDate(),
+      this.blind(),
+      this.spouseBeforeDate(),
+      this.spouseBlind()
+    ].reduce((res, e) => res + +!!e, 0)
+
     if (
       this.info.taxPayer.primaryPerson.isTaxpayerDependent ||
       (this.info.taxPayer.spouse?.isTaxpayerDependent ?? false)
     ) {
-      return Math.min(
+      const l4a = Math.min(
         federalBrackets.ordinary.status[filingStatus].deductions[0].amount,
         this.wages() > 750 ? this.wages() + 350 : 1100
       )
+      if (allowances > 0) {
+        if (
+          filingStatus === FilingStatus.HOH ||
+          filingStatus === FilingStatus.S
+        ) {
+          return l4a + allowances * 1650
+        } else {
+          return l4a + allowances * 1300
+        }
+      } else {
+        return l4a
+      }
     }
-    return federalBrackets.ordinary.status[filingStatus].deductions[0].amount
+
+    return federalBrackets.ordinary.status[filingStatus].deductions[allowances]
+      .amount
   }
 
   totalQualifiedDividends = (): number =>

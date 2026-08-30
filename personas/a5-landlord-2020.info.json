@@ -1,0 +1,72 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Robin",
+      "lastName": "Marsh",
+      "ssid": "987654340",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1976-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "5 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Teacher",
+      "income": 60000,
+      "medicareIncome": 60000,
+      "fedWithholding": 6500,
+      "ssWages": 60000,
+      "ssWithholding": 3720,
+      "medicareWithholding": 870,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 60000,
+      "stateWithholding": 4500
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [
+    {
+      "address": {
+        "address": "44 Rental Row",
+        "city": "Salem",
+        "state": "OR",
+        "zip": "97301"
+      },
+      "rentalDays": 365,
+      "personalUseDays": 0,
+      "rentReceived": 24000,
+      "propertyType": "singleFamily",
+      "qualifiedJointVenture": false,
+      "expenses": {
+        "insurance": 1200,
+        "mortgage": 4800,
+        "repairs": 2000,
+        "taxes": 3100,
+        "depreciation": 5400
+      }
+    }
+  ],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

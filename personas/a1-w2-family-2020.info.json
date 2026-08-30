@@ -1,0 +1,98 @@
+{
+  "taxPayer": {
+    "filingStatus": "MFJ",
+    "primaryPerson": {
+      "firstName": "Jordan",
+      "lastName": "Reyes",
+      "ssid": "987654320",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1984-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "1 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "spouse": {
+      "firstName": "Alexis",
+      "lastName": "Reyes",
+      "ssid": "987654321",
+      "role": "SPOUSE",
+      "isBlind": false,
+      "dateOfBirth": "1985-06-15",
+      "isTaxpayerDependent": false
+    },
+    "dependents": [
+      {
+        "firstName": "Casey",
+        "lastName": "Reyes",
+        "ssid": "987654322",
+        "role": "DEPENDENT",
+        "isBlind": false,
+        "dateOfBirth": "2011-06-15",
+        "relationship": "Daughter",
+        "qualifyingInfo": {
+          "numberOfMonths": 12,
+          "isStudent": false
+        }
+      },
+      {
+        "firstName": "Drew",
+        "lastName": "Reyes",
+        "ssid": "987654323",
+        "role": "DEPENDENT",
+        "isBlind": false,
+        "dateOfBirth": "2014-06-15",
+        "relationship": "Son",
+        "qualifyingInfo": {
+          "numberOfMonths": 12,
+          "isStudent": false
+        }
+      }
+    ]
+  },
+  "w2s": [
+    {
+      "occupation": "Project Manager",
+      "income": 85000,
+      "medicareIncome": 85000,
+      "fedWithholding": 9000,
+      "ssWages": 85000,
+      "ssWithholding": 5270,
+      "medicareWithholding": 1232.5,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 85000,
+      "stateWithholding": 6000
+    }
+  ],
+  "f1099s": [
+    {
+      "payer": "Bench Brokerage",
+      "type": "DIV",
+      "personRole": "PRIMARY",
+      "form": {
+        "dividends": 1033,
+        "qualifiedDividends": 1033,
+        "totalCapitalGainsDistributions": 0
+      }
+    }
+  ],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

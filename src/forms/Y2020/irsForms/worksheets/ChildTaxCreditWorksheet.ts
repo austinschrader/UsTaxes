@@ -35,8 +35,11 @@ export default class ChildTaxCreditWorksheet {
   // worksheet line 2
   numberQualifyingOtherDependents = (): number =>
     this.f1040.info.taxPayer.dependents.reduce(
+      // oracle-harness patch: the ternary arms were swapped — every
+      // qualifying CHILD was double-counted as an "other dependent" too
+      // ($500 of phantom ODC per child; later years count correctly)
       (total, dependent) =>
-        this.qualifiesOther(dependent) ? total : total + 1,
+        this.qualifiesOther(dependent) ? total + 1 : total,
       0
     )
 

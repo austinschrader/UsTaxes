@@ -26,16 +26,31 @@ interface FederalBrackets {
   longTermCapGains: Rates & { status: { [key in FilingStatus]: Brackets } }
 }
 
+// oracle-harness patch: deductions arrays extended per age/blindness
+// allowance count (backport of the Y2021 shape) — the Y2020 copy had a
+// single entry, so the age-65 additional standard deduction never
+// applied. TY2020 additional per Rev. Proc. 2019-44: 1,650
+// single/HoH, 1,300 married-per-allowance.
 const federalBrackets: FederalBrackets = {
   ordinary: {
     rates: [10, 12, 22, 24, 32, 35, 37],
     status: {
       [FilingStatus.S]: {
-        brackets: [9875, 40125, 85525, 163300, 207350, 510300],
+        // oracle-harness patch: the 37% threshold carried TY2019's 510,300;
+        // Rev. Proc. 2019-44 sets 518,400 for TY2020
+        brackets: [9875, 40125, 85525, 163300, 207350, 518400],
         deductions: [
           {
             name: 'Standard Deduction (Single)',
             amount: 12400
+          },
+          {
+            name: 'Standard Deduction (Single) with 1 age or blindness allowance',
+            amount: 14050
+          },
+          {
+            name: 'Standard Deduction (Single) with 2 age or blindness allowances',
+            amount: 15700
           }
         ],
         exemptions: [
@@ -51,6 +66,22 @@ const federalBrackets: FederalBrackets = {
           {
             name: 'Standard Deduction (Married)',
             amount: 24800
+          },
+          {
+            name: 'Standard Deduction (Married) with 1 age or blindness allowance',
+            amount: 26100
+          },
+          {
+            name: 'Standard Deduction (Married) with 2 age or blindness allowances',
+            amount: 27400
+          },
+          {
+            name: 'Standard Deduction (Married) with 3 age or blindness allowances',
+            amount: 28700
+          },
+          {
+            name: 'Standard Deduction (Married) with 4 age or blindness allowances',
+            amount: 30000
           }
         ],
         exemptions: [
@@ -66,6 +97,14 @@ const federalBrackets: FederalBrackets = {
           {
             name: 'Standard Deduction (Married)',
             amount: 24800
+          },
+          {
+            name: 'Standard Deduction (Married) with 1 age or blindness allowance',
+            amount: 26100
+          },
+          {
+            name: 'Standard Deduction (Married) with 2 age or blindness allowances',
+            amount: 27400
           }
         ],
         exemptions: [
@@ -76,11 +115,29 @@ const federalBrackets: FederalBrackets = {
         ]
       },
       [FilingStatus.MFS]: {
-        brackets: [9875, 40125, 85525, 163300, 207350, 510300],
+        // oracle-harness patch: this row was a copy of Single (itself carrying
+        // TY2019's 510,300); Rev. Proc. 2019-44 MFS 37% threshold is 311,025
+        brackets: [9875, 40125, 85525, 163300, 207350, 311025],
         deductions: [
           {
             name: 'Standard Deduction (Married Filing Separately)',
             amount: 12400
+          },
+          {
+            name: 'Standard Deduction (Married Filing Separately) with 1 age or blindness allowance',
+            amount: 13700
+          },
+          {
+            name: 'Standard Deduction (Married Filing Separately) with 2 age or blindness allowances',
+            amount: 15000
+          },
+          {
+            name: 'Standard Deduction (Married Filing Separately) with 3 age or blindness allowances',
+            amount: 16300
+          },
+          {
+            name: 'Standard Deduction (Married Filing Separately) with 4 age or blindness allowances',
+            amount: 17600
           }
         ],
         exemptions: [
@@ -91,11 +148,21 @@ const federalBrackets: FederalBrackets = {
         ]
       },
       [FilingStatus.HOH]: {
-        brackets: [19750, 80250, 171050, 326600, 414700, 622050],
+        // oracle-harness patch: this row was a wholesale copy of MFJ's
+        // brackets; Rev. Proc. 2019-44 HoH brackets for TY2020
+        brackets: [14100, 53700, 85500, 163300, 207350, 518400],
         deductions: [
           {
             name: 'Standard Deduction (Head of Household)',
             amount: 18650
+          },
+          {
+            name: 'Standard Deduction (Head of Household) with 1 age or blindness allowance',
+            amount: 20300
+          },
+          {
+            name: 'Standard Deduction (Head of Household) with 2 age or blindness allowances',
+            amount: 21950
           }
         ],
         exemptions: [
@@ -204,7 +271,10 @@ const unmarriedFormulas: Piecewise[] = (() => {
     [
       [0, 0],
       [7030, 538],
-      [8790, 3584],
+      // oracle-harness patch: the 0-child knee carried the 1-child max
+      // (3,584) — the origin of the stale copies later years inherited;
+      // the plateau holds the 0-child max of 538
+      [8790, 538],
       [15820, 0]
     ], // 0
     [
@@ -234,7 +304,8 @@ const marriedFormulas: Piecewise[] = (() => {
     [
       [0, 0],
       [7030, 538],
-      [14680, 3584],
+      // oracle-harness patch: same 0-child knee bug as the unmarried table
+      [14680, 538],
       [21710, 0]
     ], // 0
     [
