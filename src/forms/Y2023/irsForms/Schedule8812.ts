@@ -191,9 +191,16 @@ export default class Schedule8812 extends F1040Attachment {
 
     // TODO: check for Puerto Rico residency
     const toLine27 = (() => {
-      if (l20No && l20 > 0) {
+      // Printed-form branch (patched): the 16b checkbox's No answer
+      // (fewer than 3 children, l16b below the knee) never enters
+      // Part II-B - line 27 is min(l17, l20). With 3+ children the
+      // route runs only when l20 falls short of l17. The original
+      // branch was inverted (l20No/l20Yes carry the >= knee reversed
+      // from the printed question), sending 1-2 child filers into
+      // Part II-B and never running it for 3+ children.
+      if (l20Yes) {
         return Math.min(l17, l20)
-      } else if (l20Yes && l20 >= l17) {
+      } else if (l20 >= l17) {
         return l17
       }
     })()
