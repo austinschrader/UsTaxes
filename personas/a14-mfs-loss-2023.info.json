@@ -1,0 +1,72 @@
+{
+  "taxPayer": {
+    "filingStatus": "MFS",
+    "primaryPerson": {
+      "firstName": "Noor",
+      "lastName": "Haddad",
+      "ssid": "987654347",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1983-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "14 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "spouse": {
+      "firstName": "Sami",
+      "lastName": "Haddad",
+      "ssid": "987654348",
+      "role": "SPOUSE",
+      "isBlind": false,
+      "dateOfBirth": "1982-06-15",
+      "isTaxpayerDependent": false
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Instructor",
+      "income": 50000,
+      "medicareIncome": 50000,
+      "fedWithholding": 4800,
+      "ssWages": 50000,
+      "ssWithholding": 3100,
+      "medicareWithholding": 725,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 50000,
+      "stateWithholding": 3300
+    }
+  ],
+  "f1099s": [
+    {
+      "payer": "Bench Brokerage",
+      "type": "B",
+      "personRole": "PRIMARY",
+      "form": {
+        "shortTermProceeds": 3000,
+        "shortTermCostBasis": 8000,
+        "longTermProceeds": 0,
+        "longTermCostBasis": 0
+      }
+    }
+  ],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

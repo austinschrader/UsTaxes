@@ -1,0 +1,67 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Elena",
+      "lastName": "Vasquez",
+      "ssid": "987654349",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1975-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "15 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Claims Adjuster",
+      "income": 80000,
+      "medicareIncome": 80000,
+      "fedWithholding": 9500,
+      "ssWages": 80000,
+      "ssWithholding": 4960,
+      "medicareWithholding": 1160,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 80000,
+      "stateWithholding": 5800
+    }
+  ],
+  "f1099s": [
+    {
+      "payer": "Bench Brokerage",
+      "type": "B",
+      "personRole": "PRIMARY",
+      "form": {
+        "shortTermProceeds": 6000,
+        "shortTermCostBasis": 4000,
+        "longTermProceeds": 9000,
+        "longTermCostBasis": 6000
+      }
+    }
+  ],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": [],
+  "priorYearCapitalLossCarryover": {
+    "shortTerm": 5000,
+    "longTerm": 8000
+  }
+}
