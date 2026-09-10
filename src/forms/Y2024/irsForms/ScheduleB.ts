@@ -72,7 +72,7 @@ export default class ScheduleB extends F1040Attachment {
       .concat(Array(rightPad).fill(undefined))
   }
 
-  l2 = (): number => sumFields(this.f1040.f1099Ints().map((f) => f.form.income))
+  l2 = (): number => sumFields(this.l1Fields().map((f) => f.amount))
 
   // TODO: Interest from tax exempt savings bonds
   l3 = (): number | undefined => undefined

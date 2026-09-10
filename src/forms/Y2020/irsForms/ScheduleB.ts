@@ -46,10 +46,18 @@ export default class ScheduleB extends F1040Attachment {
     this.l1Fields().length > 0 || this.l5Fields().length > 0
 
   l1Fields = (): PayerAmount[] =>
-    this.f1040.f1099Ints().map((v) => ({
-      payer: v.payer,
-      amount: v.form.income
-    }))
+    this.f1040
+      .f1099Ints()
+      .map((v) => ({
+        payer: v.payer,
+        amount: v.form.income
+      }))
+      .concat(
+        this.f1040.k1sWithInterest().map((v) => ({
+          payer: v.partnershipName,
+          amount: v.interestIncome
+        }))
+      )
 
   l1 = (): Array<string | undefined> => {
     const payerValues = this.l1Fields().slice(
@@ -64,7 +72,7 @@ export default class ScheduleB extends F1040Attachment {
       .concat(Array(rightPad).fill(undefined))
   }
 
-  l2 = (): number => sumFields(this.f1040.f1099Ints().map((f) => f.form.income))
+  l2 = (): number => sumFields(this.l1Fields().map((f) => f.amount))
 
   // TODO: Interest from tax exempt savings bonds
   l3 = (): number | undefined => undefined
