@@ -59,11 +59,23 @@ export default class StudentLoanInterestWorksheet {
   l4 = (): number => Math.max(0, this.l2() - this.l3())
 
   l5 = (): number =>
+    // Patched to the Rev. Proc. values for TY2021 (the copy carried
+    // the TY2020 numbers forward).
     this.f1040.info.taxPayer.filingStatus === FilingStatus.MFJ ? 140000 : 70000
 
   l6 = (): number => Math.max(0, this.l4() - this.l5())
 
-  l7 = (): number => Math.min(this.l6() / 15000, 1)
+  // Patched: the joint phase-out range is $30,000 (e.g. $140k-$170k),
+  // not the single filer's $15,000 - the flat divisor made the MFJ
+  // phase-out twice as steep.
+  l7 = (): number =>
+    Math.min(
+      this.l6() /
+        (this.f1040.info.taxPayer.filingStatus === FilingStatus.MFJ
+          ? 30000
+          : 15000),
+      1
+    )
 
   l8 = (): number => this.l1() * this.l7()
 

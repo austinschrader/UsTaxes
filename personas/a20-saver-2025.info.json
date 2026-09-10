@@ -72,5 +72,23 @@
   ],
   "healthSavingsAccounts": [],
   "credits": [],
-  "individualRetirementArrangements": []
+  "individualRetirementArrangements": [
+    {
+      "payer": "Bench Funds",
+      "personRole": "SPOUSE",
+      "grossDistribution": 0,
+      "taxableAmount": 0,
+      "taxableAmountNotDetermined": false,
+      "totalDistribution": false,
+      "federalIncomeTaxWithheld": 0,
+      "planType": "RothIRA",
+      "contributions": 1200,
+      "rolloverContributions": 0,
+      "rothIraConversion": 0,
+      "recharacterizedContributions": 0,
+      "requiredMinimumDistributions": 0,
+      "lateContributions": 0,
+      "repayments": 0
+    }
+  ]
 }

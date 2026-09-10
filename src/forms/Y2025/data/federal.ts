@@ -357,8 +357,10 @@ export const iraLimits = {
  */
 export const studentLoanInterest = {
   maxDeduction: 2500,
+  // Patched: Rev. Proc. 2024-40 TY2025 values ($85k/$170k); the file
+  // carried the TY2024 numbers ($80k/$165k).
   phaseOutStart: (filingStatus: FilingStatus): number =>
-    filingStatus === FilingStatus.MFJ ? 165000 : 80000,
+    filingStatus === FilingStatus.MFJ ? 170000 : 85000,
   phaseOutRange: (filingStatus: FilingStatus): number =>
     filingStatus === FilingStatus.MFJ ? 30000 : 15000
 }
