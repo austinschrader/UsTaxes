@@ -1,0 +1,56 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Tessa",
+      "lastName": "Nakamura",
+      "ssid": "987654380",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1993-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "21 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Research Associate",
+      "income": 82000,
+      "medicareIncome": 82000,
+      "fedWithholding": 10500,
+      "ssWages": 82000,
+      "ssWithholding": 5084,
+      "medicareWithholding": 1189,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 82000,
+      "stateWithholding": 6800
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [
+    {
+      "lender": "Bench Loan Servicing",
+      "interest": 1800
+    }
+  ],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

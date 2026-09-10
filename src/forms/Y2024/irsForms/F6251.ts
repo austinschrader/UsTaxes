@@ -228,7 +228,9 @@ export default class F6251 extends F1040Attachment {
     }
     return (
       l6 * 0.28 -
-      (this.f1040.info.taxPayer.filingStatus === FilingStatus.MFS ? 2207 : 4414)
+      // Patched: TY2024 28%-bracket offset is 2% of the $232,600 knee
+      // ($116,300 MFS) - the 2207/4414 literals were stale TY2023.
+      (this.f1040.info.taxPayer.filingStatus === FilingStatus.MFS ? 2326 : 4652)
     )
   }
 
@@ -277,9 +279,10 @@ export default class F6251 extends F1040Attachment {
 
     const l18Consts: [number, number] = (() => {
       if (this.f1040.info.taxPayer.filingStatus === FilingStatus.MFS) {
-        return [110350, 2207]
+        // Patched: TY2024 values (stale TY2023 literals).
+        return [116300, 2326]
       }
-      return [220700, 4414]
+      return [232600, 4652]
     })()
 
     const l19Value: { [k in FilingStatus]: number } = {
