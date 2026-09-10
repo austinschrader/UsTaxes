@@ -394,7 +394,11 @@ export default class F1040 extends F1040Base {
   l26 = (): number =>
     this.info.estimatedTaxes.reduce((res, et) => res + et.payment, 0)
 
-  l27 = (): number | undefined => this.scheduleEIC.credit()
+  // Patched: credit() was called ungated, so a filer failing the EIC
+  // qualification chain (e.g. over the investment-income limit) still
+  // got the credit; every later year gates on isNeeded().
+  l27 = (): number | undefined =>
+    this.scheduleEIC.isNeeded() ? this.scheduleEIC.credit() : 0
   l28 = (): number | undefined => this.schedule8812.l15()
 
   l29 = (): number | undefined => this.f8863?.l8()

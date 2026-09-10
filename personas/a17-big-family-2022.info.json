@@ -1,0 +1,109 @@
+{
+  "taxPayer": {
+    "filingStatus": "MFJ",
+    "primaryPerson": {
+      "firstName": "Naomi",
+      "lastName": "Vasquez",
+      "ssid": "987654360",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1983-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "17 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "spouse": {
+      "firstName": "Ruben",
+      "lastName": "Vasquez",
+      "ssid": "987654361",
+      "role": "SPOUSE",
+      "isBlind": false,
+      "dateOfBirth": "1981-06-15",
+      "isTaxpayerDependent": false
+    },
+    "dependents": [
+      {
+        "firstName": "Ana",
+        "lastName": "Vasquez",
+        "ssid": "987654362",
+        "role": "DEPENDENT",
+        "isBlind": false,
+        "dateOfBirth": "2012-06-15",
+        "relationship": "Daughter",
+        "qualifyingInfo": {
+          "numberOfMonths": 12,
+          "isStudent": false
+        }
+      },
+      {
+        "firstName": "Mateo",
+        "lastName": "Vasquez",
+        "ssid": "987654363",
+        "role": "DEPENDENT",
+        "isBlind": false,
+        "dateOfBirth": "2014-06-15",
+        "relationship": "Son",
+        "qualifyingInfo": {
+          "numberOfMonths": 12,
+          "isStudent": false
+        }
+      },
+      {
+        "firstName": "Sofia",
+        "lastName": "Vasquez",
+        "ssid": "987654364",
+        "role": "DEPENDENT",
+        "isBlind": false,
+        "dateOfBirth": "2017-06-15",
+        "relationship": "Daughter",
+        "qualifyingInfo": {
+          "numberOfMonths": 12,
+          "isStudent": false
+        }
+      }
+    ]
+  },
+  "w2s": [
+    {
+      "occupation": "Seasonal Groundskeeper",
+      "income": 4000,
+      "medicareIncome": 4000,
+      "fedWithholding": 100,
+      "ssWages": 4000,
+      "ssWithholding": 248,
+      "medicareWithholding": 58,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 4000,
+      "stateWithholding": 80
+    }
+  ],
+  "f1099s": [
+    {
+      "payer": "Bench Credit Union",
+      "type": "INT",
+      "personRole": "PRIMARY",
+      "form": {
+        "income": 30000
+      }
+    }
+  ],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

@@ -59,7 +59,9 @@ export default class Schedule8812 extends F1040Attachment {
   medicareWithholding = (): number =>
     this.f1040.validW2s().reduce((res, w2) => res + w2.medicareWithholding, 0)
 
-  l9checkBox = (): boolean => (this.l4() ?? 0) > 4200
+  // Patched: the printed checkbox asks "is line 4 $4,200 OR MORE?" -
+  // strict > left a 3-child filer (exactly 3 x $1,400) off the route.
+  l9checkBox = (): boolean => (this.l4() ?? 0) >= 4200
 
   l9 = (): number | undefined =>
     this.l9checkBox()
@@ -92,8 +94,13 @@ export default class Schedule8812 extends F1040Attachment {
   l14 = (): number | undefined =>
     this.l9checkBox() ? Math.max(this.l8() ?? 0, this.l13() ?? 0) : undefined
 
+  // Patched: the No branch prints "the smaller of line 5 or line 8" -
+  // returning l5 alone dropped the 15%-of-earned-income limitation
+  // and paid the full per-child cap regardless of earnings.
   l15 = (): number | undefined =>
-    this.l9checkBox() ? Math.min(this.l14() ?? 0, this.l5()) : this.l5()
+    this.l9checkBox()
+      ? Math.min(this.l14() ?? 0, this.l5())
+      : Math.min(this.l5(), this.l8() ?? 0)
 
   fields = (): Field[] => [
     this.f1040.namesString(),
