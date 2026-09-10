@@ -1,0 +1,86 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Priya",
+      "lastName": "Raman",
+      "ssid": "987654352",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1977-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "18 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Architect",
+      "income": 85000,
+      "medicareIncome": 85000,
+      "fedWithholding": 10500,
+      "ssWages": 85000,
+      "ssWithholding": 5270,
+      "medicareWithholding": 1232.5,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 85000,
+      "stateWithholding": 6200
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [
+    {
+      "personRole": "PRIMARY",
+      "partnershipName": "Bench Partners LP",
+      "partnershipEin": "82-0000018",
+      "partnerOrSCorp": "P",
+      "isForeign": false,
+      "isPassive": true,
+      "ordinaryBusinessIncome": 12000.0,
+      "interestIncome": 300.0,
+      "guaranteedPaymentsForServices": 0,
+      "guaranteedPaymentsForCapital": 0,
+      "selfEmploymentEarningsA": 0,
+      "selfEmploymentEarningsB": 0,
+      "selfEmploymentEarningsC": 0,
+      "distributionsCodeAAmount": 0,
+      "section199AQBI": 0
+    },
+    {
+      "personRole": "PRIMARY",
+      "partnershipName": "Bench Ventures Inc",
+      "partnershipEin": "83-0000018",
+      "partnerOrSCorp": "S",
+      "isForeign": false,
+      "isPassive": true,
+      "ordinaryBusinessIncome": 8000.0,
+      "interestIncome": 0.0,
+      "guaranteedPaymentsForServices": 0,
+      "guaranteedPaymentsForCapital": 0,
+      "selfEmploymentEarningsA": 0,
+      "selfEmploymentEarningsB": 0,
+      "selfEmploymentEarningsC": 0,
+      "distributionsCodeAAmount": 0,
+      "section199AQBI": 0
+    }
+  ],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
