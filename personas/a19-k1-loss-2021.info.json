@@ -1,0 +1,69 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Marcus",
+      "lastName": "Webb",
+      "ssid": "987654353",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1982-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "19 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Dispatcher",
+      "income": 60000,
+      "medicareIncome": 60000,
+      "fedWithholding": 6800,
+      "ssWages": 60000,
+      "ssWithholding": 3720,
+      "medicareWithholding": 870,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 60000,
+      "stateWithholding": 4100
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [
+    {
+      "personRole": "PRIMARY",
+      "partnershipName": "Bench Storage Partners LP",
+      "partnershipEin": "82-0000019",
+      "partnerOrSCorp": "P",
+      "isForeign": false,
+      "isPassive": true,
+      "ordinaryBusinessIncome": -9000.0,
+      "interestIncome": 0.0,
+      "guaranteedPaymentsForServices": 0,
+      "guaranteedPaymentsForCapital": 0,
+      "selfEmploymentEarningsA": 0,
+      "selfEmploymentEarningsB": 0,
+      "selfEmploymentEarningsC": 0,
+      "distributionsCodeAAmount": 0,
+      "section199AQBI": 0
+    }
+  ],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

@@ -51,7 +51,11 @@ export default class Schedule3 extends F1040Attachment {
     this.claimableExcessSSTaxWithholding() > 0 ||
     (this.f1040.info.otherIncome?.foreignTaxCredit ?? 0) > 0 ||
     (this.f1040.info.otherIncome?.extensionPayment ?? 0) > 0 ||
-    (this.f1040.scheduleR?.isNeeded() ?? false)
+    (this.f1040.scheduleR?.isNeeded() ?? false) ||
+    // Patched: the saver's credit flows through Schedule 3 line 4, but
+    // isNeeded never consulted F8880 - a computed credit was silently
+    // dropped from 1040 line 20.
+    (this.f1040.f8880?.credit() ?? 0) > 0
 
   deductions = (): number => 0
   // Part I: Nonrefundable credits

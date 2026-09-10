@@ -1,0 +1,76 @@
+{
+  "taxPayer": {
+    "filingStatus": "MFJ",
+    "primaryPerson": {
+      "firstName": "Priya",
+      "lastName": "Raman",
+      "ssid": "987654370",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1992-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "20 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "spouse": {
+      "firstName": "Dev",
+      "lastName": "Raman",
+      "ssid": "987654371",
+      "role": "SPOUSE",
+      "isBlind": false,
+      "dateOfBirth": "1991-06-15",
+      "isTaxpayerDependent": false
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Dispatcher",
+      "income": 27000,
+      "medicareIncome": 27000,
+      "fedWithholding": 1600,
+      "ssWages": 27000,
+      "ssWithholding": 1674,
+      "medicareWithholding": 391.5,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 27000,
+      "stateWithholding": 1100,
+      "box12": {
+        "D": 2500
+      }
+    },
+    {
+      "occupation": "Dental Assistant",
+      "income": 21000,
+      "medicareIncome": 21000,
+      "fedWithholding": 1100,
+      "ssWages": 21000,
+      "ssWithholding": 1302,
+      "medicareWithholding": 304.5,
+      "personRole": "SPOUSE",
+      "state": "OR",
+      "stateWages": 21000,
+      "stateWithholding": 800
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
