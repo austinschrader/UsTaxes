@@ -1,0 +1,54 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Rosa",
+      "lastName": "Delgado",
+      "ssid": "987654341",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1981-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "11 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Warehouse Associate",
+      "income": 18000,
+      "medicareIncome": 18000,
+      "fedWithholding": 900,
+      "ssWages": 18000,
+      "ssWithholding": 1116,
+      "medicareWithholding": 261,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 18000,
+      "stateWithholding": 400
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": [],
+  "otherIncome": {
+    "unemploymentCompensation": 14000
+  }
+}

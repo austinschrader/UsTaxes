@@ -16,7 +16,11 @@ export default class Schedule1 extends F1040Attachment {
     this.otherIncomeStrings = new Set<string>()
   }
 
+  // oracle-harness patch (09-09): attachment never keyed on
+  // unemployment income, so a UI-only Schedule 1 was silently
+  // dropped from the assembled return.
   isNeeded = (): boolean =>
+    (this.f1040.info.otherIncome?.unemploymentCompensation ?? 0) > 0 ||
     this.f1040.scheduleE.isNeeded() ||
     (this.f1040.studentLoanInterestWorksheet !== undefined &&
       this.f1040.studentLoanInterestWorksheet.notMFS() &&

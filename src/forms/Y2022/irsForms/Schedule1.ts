@@ -14,7 +14,11 @@ export default class Schedule1 extends F1040Attachment {
     this.otherIncomeStrings = new Set<string>()
   }
 
+  // oracle-harness patch (09-09): attachment never keyed on
+  // unemployment income, so a UI-only Schedule 1 was silently
+  // dropped from the assembled return.
   isNeeded = (): boolean =>
+    (this.f1040.info.otherIncome?.unemploymentCompensation ?? 0) > 0 ||
     this.f1040.scheduleE.isNeeded() ||
     (this.f1040.studentLoanInterestWorksheet !== undefined &&
       this.f1040.studentLoanInterestWorksheet.notMFS() &&
@@ -29,7 +33,11 @@ export default class Schedule1 extends F1040Attachment {
   l4 = (): number | undefined => undefined
   l5 = (): number | undefined => this.f1040.scheduleE.l41()
   l6 = (): number | undefined => undefined
-  l7 = (): number | undefined => undefined
+  // oracle-harness patch (09-09 interview-audit sitting): l7 was a
+  // stub through Y2024 while the data model carried the field —
+  // wired identically to Y2025.
+  l7 = (): number | undefined =>
+    this.f1040.info.otherIncome?.unemploymentCompensation
   l8a = (): number | undefined => undefined
   l8b = (): number | undefined => undefined
   l8c = (): number | undefined => undefined
