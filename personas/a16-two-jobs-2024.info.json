@@ -1,0 +1,86 @@
+{
+  "taxPayer": {
+    "filingStatus": "MFJ",
+    "primaryPerson": {
+      "firstName": "Marcus",
+      "lastName": "Okafor",
+      "ssid": "987654350",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1980-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "16 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "spouse": {
+      "firstName": "Lena",
+      "lastName": "Okafor",
+      "ssid": "987654351",
+      "role": "SPOUSE",
+      "isBlind": false,
+      "dateOfBirth": "1981-06-15",
+      "isTaxpayerDependent": false
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Site Reliability Engineer",
+      "income": 115000,
+      "medicareIncome": 115000,
+      "fedWithholding": 16000,
+      "ssWages": 115000,
+      "ssWithholding": 7130,
+      "medicareWithholding": 1667.5,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 115000,
+      "stateWithholding": 8500
+    },
+    {
+      "occupation": "Site Reliability Engineer",
+      "income": 75000,
+      "medicareIncome": 75000,
+      "fedWithholding": 10000,
+      "ssWages": 75000,
+      "ssWithholding": 4650,
+      "medicareWithholding": 1087.5,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 75000,
+      "stateWithholding": 5200
+    },
+    {
+      "occupation": "Adjunct Instructor",
+      "income": 58000,
+      "medicareIncome": 58000,
+      "fedWithholding": 5500,
+      "ssWages": 58000,
+      "ssWithholding": 3596,
+      "medicareWithholding": 841,
+      "personRole": "SPOUSE",
+      "state": "OR",
+      "stateWages": 58000,
+      "stateWithholding": 3900
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

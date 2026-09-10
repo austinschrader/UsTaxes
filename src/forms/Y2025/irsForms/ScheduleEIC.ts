@@ -292,7 +292,11 @@ export default class ScheduleEIC extends F1040Attachment {
       this.allowedFilling2555() &&
       this.allowedNonresidentAlien() &&
       // Step 2
-      (this.passInvestmentIncomeLimit() || this.f4797AllowsEIC()) &&
+      // Patched: f4797AllowsEIC() returns true when no Form 4797 is
+      // filed at all, so the || made the investment-income limit dead
+      // code. The 4797 escape only exists for a return that files one.
+      (this.passInvestmentIncomeLimit() ||
+        (this.f1040.f4797 !== undefined && this.f4797AllowsEIC())) &&
       (!(
         // Step 3
         (
