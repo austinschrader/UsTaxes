@@ -327,7 +327,7 @@ interface EICDef {
 }
 
 export const QualifyingDependents = {
-  childMaxAge: 17,
+  childMaxAge: 18, // ARPA §9661: TY2021 CTC child = not attained age 18 (was the pre-ARPA 17)
   qualifyingDependentMaxAge: 19,
   qualifyingStudentMaxAge: 24
 }

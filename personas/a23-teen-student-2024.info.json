@@ -1,0 +1,91 @@
+{
+  "taxPayer": {
+    "filingStatus": "HOH",
+    "primaryPerson": {
+      "firstName": "Rosa",
+      "lastName": "Delgado",
+      "ssid": "987654380",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1980-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "23 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": [
+      {
+        "firstName": "Mateo",
+        "lastName": "Delgado",
+        "ssid": "987654381",
+        "role": "DEPENDENT",
+        "isBlind": false,
+        "dateOfBirth": "2012-06-15",
+        "relationship": "Son",
+        "qualifyingInfo": {
+          "numberOfMonths": 12,
+          "isStudent": false
+        }
+      },
+      {
+        "firstName": "Lucia",
+        "lastName": "Delgado",
+        "ssid": "987654382",
+        "role": "DEPENDENT",
+        "isBlind": false,
+        "dateOfBirth": "2007-06-15",
+        "relationship": "Daughter",
+        "qualifyingInfo": {
+          "numberOfMonths": 12,
+          "isStudent": false
+        }
+      },
+      {
+        "firstName": "Diego",
+        "lastName": "Delgado",
+        "ssid": "987654383",
+        "role": "DEPENDENT",
+        "isBlind": false,
+        "dateOfBirth": "2004-06-15",
+        "relationship": "Son",
+        "qualifyingInfo": {
+          "numberOfMonths": 12,
+          "isStudent": true
+        }
+      }
+    ]
+  },
+  "w2s": [
+    {
+      "occupation": "Shift Supervisor",
+      "income": 28000,
+      "medicareIncome": 28000,
+      "fedWithholding": 600,
+      "ssWages": 28000,
+      "ssWithholding": 1736,
+      "medicareWithholding": 406,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 28000,
+      "stateWithholding": 1100
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
