@@ -18,9 +18,12 @@ export default class ChildTaxCreditWorksheet {
     d.qualifyingInfo !== undefined &&
     !this.qualifiesChild(d) &&
     this.year - d.dateOfBirth.getFullYear() <
+      // oracle-harness patch: the arms were swapped — a full-time
+      // student was held to the under-19 limit and everyone else to the
+      // under-24 student limit (a 20-year-old student lost the $500 ODC)
       (d.qualifyingInfo.isStudent
-        ? QualifyingDependents.qualifyingDependentMaxAge
-        : QualifyingDependents.qualifyingStudentMaxAge)
+        ? QualifyingDependents.qualifyingStudentMaxAge
+        : QualifyingDependents.qualifyingDependentMaxAge)
 
   // worksheet line 1
   numberQualifyingChildren = (): number =>
