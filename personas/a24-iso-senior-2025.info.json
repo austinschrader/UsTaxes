@@ -1,0 +1,59 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Ruth",
+      "lastName": "Abara",
+      "ssid": "987654392",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1958-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "24 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Engineer",
+      "income": 70000,
+      "medicareIncome": 70000,
+      "fedWithholding": 9000,
+      "ssWages": 70000,
+      "ssWithholding": 4340,
+      "medicareWithholding": 1015,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 70000,
+      "stateWithholding": 4500
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [
+    {
+      "name": "Bench Robotics Inc.",
+      "personRole": "PRIMARY",
+      "exercisePricePerShare": 2.5,
+      "fmv": 27.5,
+      "numShares": 2400
+    }
+  ],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
