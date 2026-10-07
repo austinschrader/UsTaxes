@@ -62,6 +62,21 @@ if (!personaPath || !(year in creators)) {
 // prototype chain so methods inherited from base classes are included.
 const LINE_RE = /^l(\d+[a-z]{0,2})$/
 
+// Zero-arg = callable with no arguments. The clone compiles to ES5 under
+// ts-node, where a defaulted parameter (F6251 l4..l9's `additionalAmount = 0`)
+// counts toward Function.length and lowers to `if (x === void 0)`. Counting
+// those as args silently dropped 6251 lines 4-9 (intent-os C-7).
+const callableBare = (fn: (...a: unknown[]) => unknown): boolean => {
+  if (fn.length === 0) return true
+  const src = Function.prototype.toString.call(fn)
+  const params = /^[^(]*\(([^)]*)\)/.exec(src)?.[1] ?? ''
+  return params
+    .split(',')
+    .map((p) => p.trim())
+    .filter((p) => p !== '')
+    .every((p) => src.includes(`${p} === void 0`) || p.includes('='))
+}
+
 const extractLines = (form: Form): Record<string, number | string | boolean> => {
   const lines: Record<string, number | string | boolean> = {}
   const names = new Set<string>()
@@ -82,7 +97,7 @@ const extractLines = (form: Form): Record<string, number | string | boolean> => 
     .forEach((name) => {
       if (!/^part\w+$/.test(name)) return
       const member = (form as unknown as Record<string, unknown>)[name]
-      if (typeof member !== 'function' || member.length > 0) return
+      if (typeof member !== 'function' || !callableBare(member as never)) return
       try {
         const v = (member as () => unknown).call(form)
         if (v === null || typeof v !== 'object' || Array.isArray(v)) return
@@ -107,7 +122,7 @@ const extractLines = (form: Form): Record<string, number | string | boolean> => 
       const m = LINE_RE.exec(name)
       if (m === null) return
       const member = (form as unknown as Record<string, unknown>)[name]
-      if (typeof member !== 'function' || member.length > 0) return
+      if (typeof member !== 'function' || !callableBare(member as never)) return
       try {
         const v = (member as () => unknown).call(form)
         if (typeof v === 'number' && Number.isFinite(v)) {
