@@ -22,10 +22,24 @@ export default class Schedule8812 extends F1040Attachment {
 
   l3 = (): number => Math.max(0, this.l1() - this.l2())
 
-  l4 = (): number | undefined =>
-    this.f1040.childTaxCreditWorksheet.numberQualifyingChildren() * 1400
+  // oracle-harness patch: printed line 3 says "If zero, stop here; you
+  // cannot claim this credit" - lines 4-14 stay blank, line 15 is $0.
+  stopped = (): boolean => this.l3() === 0
 
-  l5 = (): number => Math.min(this.l3(), this.l4() ?? 0)
+  l4 = (): number | undefined =>
+    this.stopped()
+      ? undefined
+      : this.f1040.childTaxCreditWorksheet.numberQualifyingChildren() * 1400
+
+  // oracle-harness: the count box beside printed line 4 (fields() prints
+  // it) as a line the extractor sees; renumbered onto engine SCH-8812.4.
+  l4n = (): number | undefined =>
+    this.stopped()
+      ? undefined
+      : this.f1040.childTaxCreditWorksheet.numberQualifyingChildren()
+
+  l5 = (): number | undefined =>
+    this.stopped() ? undefined : Math.min(this.l3(), this.l4() ?? 0)
 
   // This is a horrible, horrible line
   // have net earnings from self-employment and used optional methods => report pub972 Earned Income Worksheet (even if taking EIC)
@@ -35,17 +49,20 @@ export default class Schedule8812 extends F1040Attachment {
   // and add combat pay in as well
   // So for now, it's just line 1 or EIC step 5 (line 9)
   // TODO: Add other earned income definitions
-  l6 = (): number =>
-    this.f1040.scheduleEIC.isNeeded()
+  l6 = (): number | undefined =>
+    this.stopped()
+      ? undefined
+      : this.f1040.scheduleEIC.isNeeded()
       ? this.f1040.scheduleEIC.earnedIncome()
       : this.f1040.l1()
 
-  l7checkBox = (): boolean => this.l6() > 2500
+  l7checkBox = (): boolean => (this.l6() ?? 0) > 2500
 
   l7 = (): number | undefined =>
-    this.l7checkBox() ? this.l6() - 2500 : undefined
+    this.l7checkBox() ? (this.l6() ?? 0) - 2500 : undefined
 
-  l8 = (): number | undefined => (this.l7() ?? 0) * 0.15
+  l8 = (): number | undefined =>
+    this.stopped() ? undefined : (this.l7() ?? 0) * 0.15
 
   ssWithholding(): number {
     if (this.f1040.validW2s().length > 0) {
@@ -61,7 +78,7 @@ export default class Schedule8812 extends F1040Attachment {
 
   // Patched: the printed checkbox asks "is line 4 $4,200 OR MORE?" -
   // strict > left a 3-child filer (exactly 3 x $1,400) off the route.
-  l9checkBox = (): boolean => (this.l4() ?? 0) >= 4200
+  l9checkBox = (): boolean => !this.stopped() && (this.l4() ?? 0) >= 4200
 
   l9 = (): number | undefined =>
     this.l9checkBox()
@@ -98,9 +115,11 @@ export default class Schedule8812 extends F1040Attachment {
   // returning l5 alone dropped the 15%-of-earned-income limitation
   // and paid the full per-child cap regardless of earnings.
   l15 = (): number | undefined =>
-    this.l9checkBox()
-      ? Math.min(this.l14() ?? 0, this.l5())
-      : Math.min(this.l5(), this.l8() ?? 0)
+    this.stopped()
+      ? 0
+      : this.l9checkBox()
+      ? Math.min(this.l14() ?? 0, this.l5() ?? 0)
+      : Math.min(this.l5() ?? 0, this.l8() ?? 0)
 
   fields = (): Field[] => [
     this.f1040.namesString(),
@@ -108,7 +127,7 @@ export default class Schedule8812 extends F1040Attachment {
     this.l1(),
     this.l2(),
     this.l3(),
-    this.f1040.childTaxCreditWorksheet.numberQualifyingChildren(),
+    this.l4n(),
     this.l4(),
     this.l5(),
     this.l6(),

@@ -73,6 +73,34 @@ const extractLines = (form: Form): Record<string, number | string | boolean> => 
   // Arrow-function line methods are instance properties, not prototype ones.
   Object.getOwnPropertyNames(form).forEach((n) => names.add(n))
 
+  // Some forms compute a whole Part in one method returning {l16a, l17, ...}
+  // (Schedule 8812 part2a/part2b, F6251 part3) — the PDF filler prints those
+  // keys, so they are lines. A directly-named line method wins on collision.
+  const partLines: Record<string, number | boolean> = {}
+  Array.from(names)
+    .sort()
+    .forEach((name) => {
+      if (!/^part\w+$/.test(name)) return
+      const member = (form as unknown as Record<string, unknown>)[name]
+      if (typeof member !== 'function' || member.length > 0) return
+      try {
+        const v = (member as () => unknown).call(form)
+        if (v === null || typeof v !== 'object' || Array.isArray(v)) return
+        Object.entries(v as Record<string, unknown>).forEach(([k, x]) => {
+          const m = LINE_RE.exec(k)
+          if (m === null) return
+          if (typeof x === 'number' && Number.isFinite(x)) {
+            partLines[m[1]] = Math.round(x * 100) / 100
+          } else if (typeof x === 'boolean') {
+            partLines[m[1]] = x
+          }
+        })
+      } catch {
+        // same rule as line methods: a throwing Part asserts nothing
+      }
+    })
+  Object.assign(lines, partLines)
+
   Array.from(names)
     .sort()
     .forEach((name) => {

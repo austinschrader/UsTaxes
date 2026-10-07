@@ -175,6 +175,9 @@ export default class Schedule8812 extends F1040Attachment {
 
   part2a = (): Part2a => {
     const l16a = Math.max(0, this.l12() - this.l14())
+    // oracle-harness patch: the printed 16a says "If zero, stop" — Part II
+    // is never completed (lines 16b-26 blank), line 27 is $0.
+    if (l16a === 0) return { allowed: false, l16a, toLine27: 0 }
     const l16bdeps = this.l4()
 
     // oracle-harness patch: 2024 refundable ACTC max is $1,700 per child
@@ -188,8 +191,8 @@ export default class Schedule8812 extends F1040Attachment {
     const l19Yes = l18a <= 2500
     const l19 = Math.max(0, l18a - 2500)
     const l20 = l19 * 0.15
-    const l20No = l16b >= 4800
-    const l20Yes = l16b < 4800
+    const l20No = l16b >= 5100
+    const l20Yes = l16b < 5100
 
     // TODO: check for Puerto Rico residency
     const toLine27 = (() => {
@@ -230,7 +233,11 @@ export default class Schedule8812 extends F1040Attachment {
     // three or more qualifying children.
     const allowed = part2a.allowed
 
-    if (!allowed) return { allowed: false }
+    // oracle-harness patch: Part II-B runs only when Part II-A routes there
+    // (3+ children and line 20 short of line 17); otherwise the printed
+    // form skips lines 21-26. Part II-A's toLine27 is set exactly when it
+    // does NOT route here.
+    if (!allowed || part2a.toLine27 !== undefined) return { allowed: false }
 
     const ssWithholding = this.f1040
       .validW2s()
