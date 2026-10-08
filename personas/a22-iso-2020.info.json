@@ -1,0 +1,59 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Felix",
+      "lastName": "Osei",
+      "ssid": "987654390",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1989-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "22 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Software Engineer",
+      "income": 180000,
+      "medicareIncome": 180000,
+      "fedWithholding": 32000,
+      "ssWages": 137700,
+      "ssWithholding": 8537.4,
+      "medicareWithholding": 2610,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 180000,
+      "stateWithholding": 14500
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [
+    {
+      "name": "Bench Robotics Inc.",
+      "personRole": "PRIMARY",
+      "exercisePricePerShare": 2.5,
+      "fmv": 27.5,
+      "numShares": 4000
+    }
+  ],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
