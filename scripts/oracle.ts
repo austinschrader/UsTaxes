@@ -77,7 +77,10 @@ const callableBare = (fn: (...a: unknown[]) => unknown): boolean => {
     .every((p) => src.includes(`${p} === void 0`) || p.includes('='))
 }
 
-const extractLines = (form: Form): Record<string, number | string | boolean> => {
+const extractLines = (
+  form: Form,
+  columns: Record<string, Array<number | null>> = {}
+): Record<string, number | string | boolean> => {
   const lines: Record<string, number | string | boolean> = {}
   const names = new Set<string>()
   let proto = Object.getPrototypeOf(form) as object | null
@@ -134,8 +137,21 @@ const extractLines = (form: Form): Record<string, number | string | boolean> => 
         } else if (typeof v === 'boolean') {
           lines[m[1]] = v
         }
-        // undefined / arrays (MatrixRows) / objects are asserted by other
-        // lines or are per-column detail; skip rather than guess.
+        else if (
+          Array.isArray(v) &&
+          v.length > 0 &&
+          v.every((x) => x === undefined || (typeof x === 'number' && Number.isFinite(x)))
+        ) {
+          // A MatrixRow (Schedule E Part I: one cell per property column,
+          // undefined = an unused column). Emitted as its own per-column
+          // record, never folded here: the caller decides what a column
+          // sum means (intent-os 10-13, BACKLOG_RENTAL_LOSSES ring 0).
+          columns[m[1]] = (v as Array<number | undefined>).map((x) =>
+            x === undefined ? null : Math.round(x * 100) / 100
+          )
+        }
+        // undefined / objects are asserted by other lines; skip rather
+        // than guess.
       } catch {
         // A line whose inputs this persona lacks may throw; that line
         // simply is not asserted by the oracle.
@@ -176,14 +192,35 @@ const [f1040, schedules] = (result as { right: [Form, Form[]] }).right
 const allForms = [f1040, ...schedules.filter((f) => f !== f1040)]
 
 const forms: Record<string, Record<string, number | string | boolean>> = {}
+const columns: Record<string, Record<string, Array<number | null>>> = {}
 allForms.forEach((f) => {
-  const lines = extractLines(f)
+  const cols: Record<string, Array<number | null>> = {}
+  const lines = extractLines(f, cols)
+  // Schedule E Part I lines 5-18 have no per-line methods: allExpenses()
+  // returns one MatrixRow per line, in the printed order (the form's own
+  // PDF fill spreads l3, l4, ...allExpenses(), l19 — advertising = 5 ...
+  // depreciation = 18). Label them so the rows grade (intent-os 10-13).
+  const se = f as unknown as { allExpenses?: () => Array<Array<number | undefined>> }
+  if (f.tag === 'f1040se' && typeof se.allExpenses === 'function') {
+    try {
+      se.allExpenses().forEach((row, i) => {
+        const ln = String(5 + i)
+        if (cols[ln] === undefined)
+          cols[ln] = row.map((x) =>
+            x === undefined ? null : Math.round(x * 100) / 100
+          )
+      })
+    } catch {
+      // asserts nothing, like a throwing line method
+    }
+  }
   if (Object.keys(lines).length > 0) forms[f.tag] = lines
+  if (Object.keys(cols).length > 0) columns[f.tag] = cols
 })
 
 process.stdout.write(
   JSON.stringify(
-    { ustaxes_commit: commit, year, status: 'ok', errors: [], forms },
+    { ustaxes_commit: commit, year, status: 'ok', errors: [], forms, columns },
     null,
     1
   )

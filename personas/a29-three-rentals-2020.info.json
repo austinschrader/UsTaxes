@@ -1,0 +1,112 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Dana",
+      "lastName": "Okafor",
+      "ssid": "987654440",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1969-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "33 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Engineer",
+      "income": 120000,
+      "medicareIncome": 120000,
+      "fedWithholding": 18000,
+      "ssWages": 120000,
+      "ssWithholding": 7440,
+      "medicareWithholding": 1740,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 120000,
+      "stateWithholding": 9000
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [
+    {
+      "address": {
+        "address": "12 Maple St",
+        "city": "Salem",
+        "state": "OR",
+        "zip": "97301"
+      },
+      "rentalDays": 365,
+      "personalUseDays": 0,
+      "rentReceived": 30000,
+      "propertyType": "singleFamily",
+      "qualifiedJointVenture": false,
+      "expenses": {
+        "insurance": 1500,
+        "mortgage": 6000,
+        "repairs": 1500,
+        "taxes": 3500,
+        "depreciation": 7000
+      }
+    },
+    {
+      "address": {
+        "address": "210 Oak Ave",
+        "city": "Salem",
+        "state": "OR",
+        "zip": "97302"
+      },
+      "rentalDays": 365,
+      "personalUseDays": 0,
+      "rentReceived": 18000,
+      "propertyType": "singleFamily",
+      "qualifiedJointVenture": false,
+      "expenses": {
+        "insurance": 1400,
+        "mortgage": 14000,
+        "repairs": 4000,
+        "taxes": 4200,
+        "depreciation": 12000
+      }
+    },
+    {
+      "address": {
+        "address": "7 Cedar Ln",
+        "city": "Keizer",
+        "state": "OR",
+        "zip": "97303"
+      },
+      "rentalDays": 365,
+      "personalUseDays": 0,
+      "rentReceived": 15000,
+      "propertyType": "singleFamily",
+      "qualifiedJointVenture": false,
+      "expenses": {
+        "insurance": 1200,
+        "mortgage": 12000,
+        "repairs": 3000,
+        "taxes": 3800,
+        "depreciation": 10000
+      }
+    }
+  ],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

@@ -1,0 +1,51 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Priya",
+      "lastName": "Halvorsen",
+      "ssid": "987654416",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1978-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "33 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Engineering Director",
+      "income": 190000,
+      "medicareIncome": 190000,
+      "fedWithholding": 30000,
+      "ssWages": 176100,
+      "ssWithholding": 10918.2,
+      "medicareWithholding": 2755,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 190000,
+      "stateWithholding": 15800
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

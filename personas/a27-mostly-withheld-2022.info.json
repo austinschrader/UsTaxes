@@ -1,0 +1,51 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Nadia",
+      "lastName": "Ferro",
+      "ssid": "987654412",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1984-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "31 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Operations Manager",
+      "income": 120000,
+      "medicareIncome": 120000,
+      "fedWithholding": 16800,
+      "ssWages": 120000,
+      "ssWithholding": 7440,
+      "medicareWithholding": 1740,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 120000,
+      "stateWithholding": 9800
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
