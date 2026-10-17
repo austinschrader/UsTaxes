@@ -1,0 +1,51 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Owen",
+      "lastName": "Batista",
+      "ssid": "987654432",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1989-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "33 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Store Clerk",
+      "income": 20000,
+      "medicareIncome": 20000,
+      "fedWithholding": 800,
+      "ssWages": 20000,
+      "ssWithholding": 1240,
+      "medicareWithholding": 290,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 20000,
+      "stateWithholding": 600
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

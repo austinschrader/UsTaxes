@@ -1,0 +1,51 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Rosa",
+      "lastName": "Lindqvist",
+      "ssid": "987654431",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1987-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "32 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Store Clerk",
+      "income": 30000,
+      "medicareIncome": 30000,
+      "fedWithholding": 2000,
+      "ssWages": 30000,
+      "ssWithholding": 1860,
+      "medicareWithholding": 435,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 30000,
+      "stateWithholding": 1500
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
