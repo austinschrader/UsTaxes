@@ -1,0 +1,55 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Dana",
+      "lastName": "Pryor",
+      "ssid": "987654399",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1981-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "37 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Dispatcher",
+      "income": 31000,
+      "medicareIncome": 31000,
+      "fedWithholding": 2100,
+      "ssWages": 31000,
+      "ssWithholding": 1922,
+      "medicareWithholding": 449.5,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 31000,
+      "stateWithholding": 1700
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": [],
+  "otherIncome": {
+    "unemploymentCompensation": 5200,
+    "cancellationOfDebt": 4800
+  }
+}
