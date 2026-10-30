@@ -1,0 +1,65 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Robin",
+      "lastName": "Achterberg",
+      "ssid": "987654400",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1984-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "38 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Optician",
+      "income": 52000,
+      "medicareIncome": 52000,
+      "fedWithholding": 4300,
+      "ssWages": 52000,
+      "ssWithholding": 3224,
+      "medicareWithholding": 754,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 52000,
+      "stateWithholding": 3100,
+      "box12": {
+        "W": 2400
+      }
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [
+    {
+      "label": "Bench HSA",
+      "coverageType": "self-only",
+      "contributions": 0,
+      "personRole": "PRIMARY",
+      "startDate": "2025-01-01",
+      "endDate": "2025-12-31",
+      "totalDistributions": 3000,
+      "qualifiedDistributions": 2200
+    }
+  ],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
