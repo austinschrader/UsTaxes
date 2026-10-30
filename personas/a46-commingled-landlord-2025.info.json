@@ -1,0 +1,152 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Morgan",
+      "lastName": "Hale",
+      "ssid": "987654467",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1973-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "67 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Nurse manager",
+      "income": 95000,
+      "medicareIncome": 95000,
+      "fedWithholding": 12500,
+      "ssWages": 95000,
+      "ssWithholding": 5890,
+      "medicareWithholding": 1377.5,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 95000,
+      "stateWithholding": 7400
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [
+    {
+      "address": {
+        "address": "18 Birch St",
+        "city": "Salem",
+        "state": "OR",
+        "zip": "97301"
+      },
+      "rentalDays": 365,
+      "personalUseDays": 0,
+      "rentReceived": 21600,
+      "propertyType": "singleFamily",
+      "qualifiedJointVenture": false,
+      "expenses": {
+        "insurance": 1100,
+        "mortgage": 5200,
+        "repairs": 1450,
+        "taxes": 2900,
+        "depreciation": 6200
+      }
+    },
+    {
+      "address": {
+        "address": "402 Alder Ave",
+        "city": "Salem",
+        "state": "OR",
+        "zip": "97302"
+      },
+      "rentalDays": 365,
+      "personalUseDays": 0,
+      "rentReceived": 19200,
+      "propertyType": "singleFamily",
+      "qualifiedJointVenture": false,
+      "expenses": {
+        "insurance": 1000,
+        "mortgage": 4100,
+        "repairs": 2300,
+        "taxes": 2600,
+        "depreciation": 5500
+      }
+    },
+    {
+      "address": {
+        "address": "9 Fir Ct",
+        "city": "Keizer",
+        "state": "OR",
+        "zip": "97303"
+      },
+      "rentalDays": 365,
+      "personalUseDays": 0,
+      "rentReceived": 16800,
+      "propertyType": "singleFamily",
+      "qualifiedJointVenture": false,
+      "expenses": {
+        "insurance": 950,
+        "mortgage": 3600,
+        "repairs": 900,
+        "taxes": 2400,
+        "depreciation": 4800
+      }
+    },
+    {
+      "address": {
+        "address": "77 Spruce Ln",
+        "city": "Salem",
+        "state": "OR",
+        "zip": "97304"
+      },
+      "rentalDays": 365,
+      "personalUseDays": 0,
+      "rentReceived": 14400,
+      "propertyType": "singleFamily",
+      "qualifiedJointVenture": false,
+      "expenses": {
+        "insurance": 1300,
+        "mortgage": 9800,
+        "repairs": 3900,
+        "taxes": 3700,
+        "depreciation": 8900
+      }
+    },
+    {
+      "address": {
+        "address": "1260 Hemlock Rd",
+        "city": "Turner",
+        "state": "OR",
+        "zip": "97392"
+      },
+      "rentalDays": 365,
+      "personalUseDays": 0,
+      "rentReceived": 12000,
+      "propertyType": "singleFamily",
+      "qualifiedJointVenture": false,
+      "expenses": {
+        "insurance": 1200,
+        "mortgage": 8700,
+        "repairs": 2600,
+        "taxes": 3300,
+        "depreciation": 7600
+      }
+    }
+  ],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
