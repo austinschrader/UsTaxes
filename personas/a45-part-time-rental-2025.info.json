@@ -1,0 +1,72 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Dana",
+      "lastName": "Lowe",
+      "ssid": "987654466",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1978-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "66 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Teacher",
+      "income": 60000,
+      "medicareIncome": 60000,
+      "fedWithholding": 6500,
+      "ssWages": 60000,
+      "ssWithholding": 3720,
+      "medicareWithholding": 870,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 60000,
+      "stateWithholding": 4500
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [
+    {
+      "address": {
+        "address": "9 Cabin Loop",
+        "city": "Sisters",
+        "state": "OR",
+        "zip": "97759"
+      },
+      "rentalDays": 60,
+      "personalUseDays": 60,
+      "rentReceived": 6000,
+      "propertyType": "singleFamily",
+      "qualifiedJointVenture": false,
+      "expenses": {
+        "insurance": 1200,
+        "mortgage": 4800,
+        "repairs": 2000,
+        "taxes": 3100,
+        "depreciation": 5400
+      }
+    }
+  ],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
