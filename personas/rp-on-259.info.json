@@ -1,0 +1,65 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Sam",
+      "lastName": "Okafor",
+      "ssid": "987654401",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1987-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "39 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Planner",
+      "income": 88000,
+      "medicareIncome": 88000,
+      "fedWithholding": 7600,
+      "ssWages": 88000,
+      "ssWithholding": 5456,
+      "medicareWithholding": 1276,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 88000,
+      "stateWithholding": 5900,
+      "box12": {
+        "W": 3000
+      }
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [
+    {
+      "label": "Bench HSA",
+      "coverageType": "self-only",
+      "contributions": 0,
+      "personRole": "PRIMARY",
+      "startDate": "2025-01-01",
+      "endDate": "2025-12-31",
+      "totalDistributions": 2000,
+      "qualifiedDistributions": 500
+    }
+  ],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

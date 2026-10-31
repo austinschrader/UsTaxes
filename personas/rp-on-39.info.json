@@ -1,0 +1,45 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Riley",
+      "lastName": "Vega",
+      "ssid": "987654330",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1985-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "2 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": [],
+  "selfEmployedIncome": [
+    {
+      "businessName": "Vega Contracting",
+      "personRole": "PRIMARY",
+      "grossReceipts": 215000,
+      "expenses": 5000
+    }
+  ]
+}

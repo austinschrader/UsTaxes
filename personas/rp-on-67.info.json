@@ -1,0 +1,73 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Marcus",
+      "lastName": "Bell",
+      "ssid": "987654346",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1980-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "13 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Architect",
+      "income": 90000,
+      "medicareIncome": 90000,
+      "fedWithholding": 12000,
+      "ssWages": 90000,
+      "ssWithholding": 5580,
+      "medicareWithholding": 1305,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 90000,
+      "stateWithholding": 6500
+    }
+  ],
+  "f1099s": [
+    {
+      "payer": "Bench Brokerage",
+      "type": "DIV",
+      "personRole": "PRIMARY",
+      "form": {
+        "dividends": 4000,
+        "qualifiedDividends": 3500,
+        "totalCapitalGainsDistributions": 2000
+      }
+    },
+    {
+      "payer": "Bench Brokerage",
+      "type": "B",
+      "personRole": "PRIMARY",
+      "form": {
+        "shortTermProceeds": 5000,
+        "shortTermCostBasis": 9000,
+        "longTermProceeds": 20000,
+        "longTermCostBasis": 8000
+      }
+    }
+  ],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
