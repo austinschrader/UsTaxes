@@ -1,0 +1,62 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Ruth",
+      "lastName": "Okoye",
+      "ssid": "987654460",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1967-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "67 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Nurse",
+      "income": 72000,
+      "medicareIncome": 72000,
+      "fedWithholding": 8000,
+      "ssWages": 72000,
+      "ssWithholding": 4464,
+      "medicareWithholding": 1044,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 72000,
+      "stateWithholding": 5200
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [
+    {
+      "label": "Bench HSA",
+      "coverageType": "self-only",
+      "contributions": 5300,
+      "personRole": "PRIMARY",
+      "startDate": "2024-01-01",
+      "endDate": "2024-12-31",
+      "totalDistributions": 0,
+      "qualifiedDistributions": 0
+    }
+  ],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

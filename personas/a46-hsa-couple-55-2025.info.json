@@ -1,0 +1,94 @@
+{
+  "taxPayer": {
+    "filingStatus": "MFJ",
+    "primaryPerson": {
+      "firstName": "Ruth",
+      "lastName": "Okoye",
+      "ssid": "987654460",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1968-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "67 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "spouse": {
+      "firstName": "Daniel",
+      "lastName": "Okoye",
+      "ssid": "987654461",
+      "role": "SPOUSE",
+      "isBlind": false,
+      "dateOfBirth": "1980-06-15",
+      "isTaxpayerDependent": false
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Nurse",
+      "income": 92000,
+      "medicareIncome": 92000,
+      "fedWithholding": 10000,
+      "ssWages": 92000,
+      "ssWithholding": 5704,
+      "medicareWithholding": 1334,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 92000,
+      "stateWithholding": 6500
+    },
+    {
+      "occupation": "Dispatcher",
+      "income": 68000,
+      "medicareIncome": 68000,
+      "fedWithholding": 7000,
+      "ssWages": 68000,
+      "ssWithholding": 4216,
+      "medicareWithholding": 986,
+      "personRole": "SPOUSE",
+      "state": "OR",
+      "stateWages": 68000,
+      "stateWithholding": 4800
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [
+    {
+      "label": "Bench HSA",
+      "coverageType": "self-only",
+      "contributions": 5300,
+      "personRole": "PRIMARY",
+      "startDate": "2025-01-01",
+      "endDate": "2025-12-31",
+      "totalDistributions": 0,
+      "qualifiedDistributions": 0
+    },
+    {
+      "label": "Bench HSA",
+      "coverageType": "self-only",
+      "contributions": 4300,
+      "personRole": "SPOUSE",
+      "startDate": "2025-01-01",
+      "endDate": "2025-12-31",
+      "totalDistributions": 0,
+      "qualifiedDistributions": 0
+    }
+  ],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
