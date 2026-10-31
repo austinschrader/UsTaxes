@@ -1,0 +1,95 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Riley",
+      "lastName": "Hart",
+      "ssid": "987654464",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1987-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "64 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Nurse",
+      "income": 95000,
+      "medicareIncome": 95000,
+      "fedWithholding": 12000,
+      "ssWages": 95000,
+      "ssWithholding": 5890,
+      "medicareWithholding": 1377.5,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 95000,
+      "stateWithholding": 7800
+    }
+  ],
+  "f1099s": [
+    {
+      "payer": "Bench Bank",
+      "type": "INT",
+      "personRole": "PRIMARY",
+      "form": {
+        "income": 800
+      }
+    },
+    {
+      "payer": "Bench Brokerage",
+      "type": "DIV",
+      "personRole": "PRIMARY",
+      "form": {
+        "dividends": 3000,
+        "qualifiedDividends": 2600,
+        "totalCapitalGainsDistributions": 0
+      }
+    },
+    {
+      "payer": "Bench Brokerage",
+      "type": "B",
+      "personRole": "PRIMARY",
+      "form": {
+        "shortTermProceeds": 4000,
+        "shortTermCostBasis": 3500,
+        "longTermProceeds": 15000,
+        "longTermCostBasis": 9000
+      }
+    }
+  ],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": [],
+  "itemizedDeductions": {
+    "medicalAndDental": 0,
+    "stateAndLocalTaxes": 0,
+    "isSalesTax": false,
+    "stateAndLocalRealEstateTaxes": 1000,
+    "stateAndLocalPropertyTaxes": 0,
+    "interest8a": 1000,
+    "interest8b": 0,
+    "interest8c": 0,
+    "interest8d": 0,
+    "investmentInterest": 0,
+    "charityCashCheck": 0,
+    "charityOther": 0
+  }
+}

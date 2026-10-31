@@ -1,0 +1,103 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Morgan",
+      "lastName": "Vale",
+      "ssid": "987654465",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1984-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "65 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Engineer",
+      "income": 240000,
+      "medicareIncome": 240000,
+      "fedWithholding": 48000,
+      "ssWages": 176100,
+      "ssWithholding": 10918.2,
+      "medicareWithholding": 3840,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 240000,
+      "stateWithholding": 19000,
+      "box12": {
+        "W": 4300
+      }
+    }
+  ],
+  "f1099s": [
+    {
+      "payer": "Bench Bank",
+      "type": "INT",
+      "personRole": "PRIMARY",
+      "form": {
+        "income": 2500
+      }
+    },
+    {
+      "payer": "Bench Brokerage",
+      "type": "DIV",
+      "personRole": "PRIMARY",
+      "form": {
+        "dividends": 9000,
+        "qualifiedDividends": 8000,
+        "totalCapitalGainsDistributions": 1500
+      }
+    },
+    {
+      "payer": "Bench Brokerage",
+      "type": "B",
+      "personRole": "PRIMARY",
+      "form": {
+        "shortTermProceeds": 12000,
+        "shortTermCostBasis": 10000,
+        "longTermProceeds": 60000,
+        "longTermCostBasis": 30000
+      }
+    }
+  ],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [
+    {
+      "label": "Bench HSA",
+      "coverageType": "self-only",
+      "contributions": 0,
+      "personRole": "PRIMARY",
+      "startDate": "2025-01-01",
+      "endDate": "2025-12-31",
+      "totalDistributions": 0,
+      "qualifiedDistributions": 0
+    }
+  ],
+  "credits": [],
+  "individualRetirementArrangements": [],
+  "selfEmployedIncome": [
+    {
+      "businessName": "Vale Consulting",
+      "personRole": "PRIMARY",
+      "grossReceipts": 50000,
+      "expenses": 0
+    }
+  ]
+}
