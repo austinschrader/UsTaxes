@@ -1,0 +1,54 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Lena",
+      "lastName": "Ruiz",
+      "ssid": "987654605",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1996-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "605 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Medical assistant",
+      "income": 36000,
+      "medicareIncome": 36000,
+      "fedWithholding": 1800,
+      "ssWages": 36000,
+      "ssWithholding": 2232,
+      "medicareWithholding": 522,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 36000,
+      "stateWithholding": 1500,
+      "box12": {
+        "D": 2000
+      }
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
