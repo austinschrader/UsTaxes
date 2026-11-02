@@ -1,0 +1,40 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Tomas",
+      "lastName": "Ferreira",
+      "ssid": "987654980",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1981-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "98 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": [],
+  "otherIncome": {
+    "cancellationOfDebt": 3200
+  }
+}

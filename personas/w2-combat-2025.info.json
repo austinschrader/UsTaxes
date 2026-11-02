@@ -1,0 +1,54 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Dana",
+      "lastName": "Okafor",
+      "ssid": "987654640",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "2001-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "64 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Soldier",
+      "income": 30000,
+      "medicareIncome": 30000,
+      "fedWithholding": 1500,
+      "ssWages": 30000,
+      "ssWithholding": 1860,
+      "medicareWithholding": 435,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 30000,
+      "stateWithholding": 0,
+      "box12": {
+        "Q": 12000
+      }
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

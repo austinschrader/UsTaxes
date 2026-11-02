@@ -47,5 +47,8 @@
   ],
   "healthSavingsAccounts": [],
   "credits": [],
-  "individualRetirementArrangements": []
+  "individualRetirementArrangements": [],
+  "obbbDeductions": {
+    "qualifiedTips": 9000
+  }
 }

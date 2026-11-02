@@ -1,0 +1,55 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Jordan",
+      "lastName": "Reyes",
+      "ssid": "987652050",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1987-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "205 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Employee",
+      "income": 38000,
+      "medicareIncome": 38000,
+      "fedWithholding": 2900,
+      "ssWages": 38000,
+      "ssWithholding": 2356,
+      "medicareWithholding": 551,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 38000,
+      "stateWithholding": 2000,
+      "box12": {
+        "A": 310,
+        "B": 72
+      }
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

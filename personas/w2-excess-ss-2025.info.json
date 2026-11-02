@@ -2,15 +2,15 @@
   "taxPayer": {
     "filingStatus": "S",
     "primaryPerson": {
-      "firstName": "Ari",
-      "lastName": "Vance",
-      "ssid": "987654603",
+      "firstName": "Jordan",
+      "lastName": "Reyes",
+      "ssid": "987652060",
       "role": "PRIMARY",
       "isBlind": false,
-      "dateOfBirth": "1984-06-15",
+      "dateOfBirth": "1987-06-15",
       "isTaxpayerDependent": false,
       "address": {
-        "address": "603 Bench Way",
+        "address": "206 Bench Way",
         "city": "Portland",
         "state": "OR",
         "zip": "97201"
@@ -20,7 +20,7 @@
   },
   "w2s": [
     {
-      "occupation": "Engineer",
+      "occupation": "Employee",
       "income": 120000,
       "medicareIncome": 120000,
       "fedWithholding": 19000,
@@ -33,17 +33,17 @@
       "stateWithholding": 9000
     },
     {
-      "occupation": "Engineer",
-      "income": 100000,
-      "medicareIncome": 100000,
-      "fedWithholding": 15000,
-      "ssWages": 100000,
-      "ssWithholding": 6200,
-      "medicareWithholding": 1450,
+      "occupation": "Employee",
+      "income": 95000,
+      "medicareIncome": 95000,
+      "fedWithholding": 13000,
+      "ssWages": 95000,
+      "ssWithholding": 5890,
+      "medicareWithholding": 1377.5,
       "personRole": "PRIMARY",
       "state": "OR",
-      "stateWages": 100000,
-      "stateWithholding": 7500
+      "stateWages": 95000,
+      "stateWithholding": 7000
     }
   ],
   "f1099s": [],

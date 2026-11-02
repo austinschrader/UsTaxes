@@ -21,6 +21,7 @@ export default class Schedule1 extends F1040Attachment {
   // dropped from the assembled return.
   isNeeded = (): boolean =>
     (this.f1040.info.otherIncome?.unemploymentCompensation ?? 0) > 0 ||
+    (this.f1040.info.otherIncome?.cancellationOfDebt ?? 0) > 0 || // 8c alone attaches Schedule 1 (intent-os COMPUTED-95)
     this.f1040.scheduleE.isNeeded() ||
     (this.f1040.studentLoanInterestWorksheet !== undefined &&
       this.f1040.studentLoanInterestWorksheet.notMFS() &&

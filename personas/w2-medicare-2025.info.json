@@ -2,15 +2,15 @@
   "taxPayer": {
     "filingStatus": "S",
     "primaryPerson": {
-      "firstName": "Neil",
-      "lastName": "Okoro",
-      "ssid": "987654604",
+      "firstName": "Max",
+      "lastName": "Bench",
+      "ssid": "987655800",
       "role": "PRIMARY",
       "isBlind": false,
-      "dateOfBirth": "1975-06-15",
+      "dateOfBirth": "1980-06-15",
       "isTaxpayerDependent": false,
       "address": {
-        "address": "604 Bench Way",
+        "address": "58 Bench Way",
         "city": "Portland",
         "state": "OR",
         "zip": "97201"
@@ -20,17 +20,17 @@
   },
   "w2s": [
     {
-      "occupation": "Director",
-      "income": 260000,
-      "medicareIncome": 260000,
-      "fedWithholding": 52000,
+      "occupation": "Engineer",
+      "income": 240000,
+      "medicareIncome": 240000,
+      "fedWithholding": 45000,
       "ssWages": 176100,
       "ssWithholding": 10918.2,
-      "medicareWithholding": 4310,
+      "medicareWithholding": 3840,
       "personRole": "PRIMARY",
       "state": "OR",
-      "stateWages": 260000,
-      "stateWithholding": 22000
+      "stateWages": 240000,
+      "stateWithholding": 19000
     }
   ],
   "f1099s": [],
