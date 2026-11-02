@@ -1,0 +1,49 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Odette",
+      "lastName": "Marlow",
+      "ssid": "987654982",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1957-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "100 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [],
+  "f1099s": [
+    {
+      "payer": "Bench Pension Trust",
+      "type": "R",
+      "personRole": "PRIMARY",
+      "form": {
+        "grossDistribution": 24000,
+        "taxableAmount": 24000,
+        "federalIncomeTaxWithheld": 2400,
+        "planType": "Pension"
+      }
+    }
+  ],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
