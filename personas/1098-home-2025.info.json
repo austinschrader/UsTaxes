@@ -1,0 +1,65 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Dana",
+      "lastName": "Hill",
+      "ssid": "987654490",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1985-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "49 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Analyst",
+      "income": 120000,
+      "medicareIncome": 120000,
+      "fedWithholding": 15000,
+      "ssWages": 120000,
+      "ssWithholding": 7440,
+      "medicareWithholding": 1740,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 120000,
+      "stateWithholding": 7000
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": [],
+  "itemizedDeductions": {
+    "medicalAndDental": 0,
+    "stateAndLocalTaxes": 7000,
+    "isSalesTax": false,
+    "stateAndLocalRealEstateTaxes": 6000,
+    "stateAndLocalPropertyTaxes": 0,
+    "interest8a": 18000,
+    "interest8b": 0,
+    "interest8c": 0,
+    "interest8d": 0,
+    "investmentInterest": 0,
+    "charityCashCheck": 0,
+    "charityOther": 0
+  }
+}

@@ -50,7 +50,7 @@
   "individualRetirementArrangements": [],
   "itemizedDeductions": {
     "medicalAndDental": 0,
-    "stateAndLocalTaxes": 0,
+    "stateAndLocalTaxes": 8000,
     "isSalesTax": false,
     "stateAndLocalRealEstateTaxes": 6000,
     "stateAndLocalPropertyTaxes": 0,
