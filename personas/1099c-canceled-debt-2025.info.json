@@ -2,15 +2,15 @@
   "taxPayer": {
     "filingStatus": "S",
     "primaryPerson": {
-      "firstName": "Tomas",
-      "lastName": "Ferreira",
-      "ssid": "987654980",
+      "firstName": "Noor",
+      "lastName": "Halvorsen",
+      "ssid": "987654961",
       "role": "PRIMARY",
       "isBlind": false,
-      "dateOfBirth": "1981-06-15",
+      "dateOfBirth": "1984-06-15",
       "isTaxpayerDependent": false,
       "address": {
-        "address": "98 Bench Way",
+        "address": "97 Bench Way",
         "city": "Portland",
         "state": "OR",
         "zip": "97201"
@@ -18,7 +18,21 @@
     },
     "dependents": []
   },
-  "w2s": [],
+  "w2s": [
+    {
+      "occupation": "Clerk",
+      "income": 42000,
+      "medicareIncome": 42000,
+      "fedWithholding": 3600,
+      "ssWages": 42000,
+      "ssWithholding": 2604,
+      "medicareWithholding": 609,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 42000,
+      "stateWithholding": 2500
+    }
+  ],
   "f1099s": [],
   "estimatedTaxes": [],
   "realEstate": [],
