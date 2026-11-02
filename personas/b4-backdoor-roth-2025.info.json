@@ -1,0 +1,60 @@
+{
+  "taxPayer": {
+    "filingStatus": "MFJ",
+    "primaryPerson": {
+      "firstName": "Lena",
+      "lastName": "Ortiz",
+      "ssid": "987654550",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1984-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "100 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "spouse": {
+      "firstName": "Dev",
+      "lastName": "Ortiz",
+      "ssid": "987654551",
+      "role": "SPOUSE",
+      "isBlind": false,
+      "dateOfBirth": "1982-06-15",
+      "isTaxpayerDependent": false
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Employee",
+      "income": 150000,
+      "medicareIncome": 150000,
+      "fedWithholding": 18000,
+      "ssWages": 150000,
+      "ssWithholding": 9300,
+      "medicareWithholding": 2175,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 150000,
+      "stateWithholding": 9000
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
