@@ -1,0 +1,72 @@
+{
+  "taxPayer": {
+    "filingStatus": "MFJ",
+    "primaryPerson": {
+      "firstName": "June",
+      "lastName": "Alder",
+      "ssid": "987654530",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1959-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "98 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "spouse": {
+      "firstName": "Ray",
+      "lastName": "Alder",
+      "ssid": "987654531",
+      "role": "SPOUSE",
+      "isBlind": false,
+      "dateOfBirth": "1967-06-15",
+      "isTaxpayerDependent": false
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Clerk",
+      "income": 12000,
+      "medicareIncome": 12000,
+      "fedWithholding": 400,
+      "ssWages": 12000,
+      "ssWithholding": 744,
+      "medicareWithholding": 174,
+      "personRole": "SPOUSE",
+      "state": "OR",
+      "stateWages": 12000,
+      "stateWithholding": 600
+    }
+  ],
+  "f1099s": [
+    {
+      "payer": "Bench Pension Trust",
+      "type": "R",
+      "personRole": "PRIMARY",
+      "form": {
+        "grossDistribution": 14000,
+        "taxableAmount": 14000,
+        "federalIncomeTaxWithheld": 800,
+        "planType": "Pension"
+      }
+    }
+  ],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}

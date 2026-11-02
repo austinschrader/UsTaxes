@@ -1,0 +1,65 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Robin",
+      "lastName": "Hale",
+      "ssid": "987654520",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1985-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "52 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Analyst",
+      "income": 90000,
+      "medicareIncome": 90000,
+      "fedWithholding": 9000,
+      "ssWages": 90000,
+      "ssWithholding": 5580,
+      "medicareWithholding": 1305,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 90000,
+      "stateWithholding": 5000
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": [],
+  "itemizedDeductions": {
+    "medicalAndDental": 0,
+    "stateAndLocalTaxes": 5000,
+    "isSalesTax": false,
+    "stateAndLocalRealEstateTaxes": 6000,
+    "stateAndLocalPropertyTaxes": 0,
+    "interest8a": 14000,
+    "interest8b": 0,
+    "interest8c": 0,
+    "interest8d": 0,
+    "investmentInterest": 0,
+    "charityCashCheck": 0,
+    "charityOther": 0
+  }
+}

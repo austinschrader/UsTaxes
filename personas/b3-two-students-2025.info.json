@@ -1,0 +1,87 @@
+{
+  "taxPayer": {
+    "filingStatus": "MFJ",
+    "primaryPerson": {
+      "firstName": "Morgan",
+      "lastName": "Reyes",
+      "ssid": "987654540",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1977-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "99 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "spouse": {
+      "firstName": "Sam",
+      "lastName": "Reyes",
+      "ssid": "987654541",
+      "role": "SPOUSE",
+      "isBlind": false,
+      "dateOfBirth": "1978-06-15",
+      "isTaxpayerDependent": false
+    },
+    "dependents": [
+      {
+        "firstName": "Avery",
+        "lastName": "Reyes",
+        "ssid": "987654542",
+        "role": "DEPENDENT",
+        "isBlind": false,
+        "dateOfBirth": "2006-06-15",
+        "relationship": "Daughter",
+        "qualifyingInfo": {
+          "numberOfMonths": 12,
+          "isStudent": true
+        }
+      },
+      {
+        "firstName": "Blake",
+        "lastName": "Reyes",
+        "ssid": "987654543",
+        "role": "DEPENDENT",
+        "isBlind": false,
+        "dateOfBirth": "2005-06-15",
+        "relationship": "Son",
+        "qualifyingInfo": {
+          "numberOfMonths": 12,
+          "isStudent": true
+        }
+      }
+    ]
+  },
+  "w2s": [
+    {
+      "occupation": "Employee",
+      "income": 90000,
+      "medicareIncome": 90000,
+      "fedWithholding": 7000,
+      "ssWages": 90000,
+      "ssWithholding": 5580,
+      "medicareWithholding": 1305,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 90000,
+      "stateWithholding": 5000
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
