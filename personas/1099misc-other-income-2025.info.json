@@ -1,0 +1,51 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Theo",
+      "lastName": "Brandvold",
+      "ssid": "987655021",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1980-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "102 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Clerk",
+      "income": 52000,
+      "medicareIncome": 52000,
+      "fedWithholding": 4800,
+      "ssWages": 52000,
+      "ssWithholding": 3224,
+      "medicareWithholding": 754,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 52000,
+      "stateWithholding": 3100
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
