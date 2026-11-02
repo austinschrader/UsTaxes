@@ -2,15 +2,15 @@
   "taxPayer": {
     "filingStatus": "S",
     "primaryPerson": {
-      "firstName": "Robin",
-      "lastName": "Hale",
-      "ssid": "987654520",
+      "firstName": "Nora",
+      "lastName": "Vale",
+      "ssid": "987654098",
       "role": "PRIMARY",
       "isBlind": false,
       "dateOfBirth": "1985-06-15",
       "isTaxpayerDependent": false,
       "address": {
-        "address": "52 Bench Way",
+        "address": "98 Bench Way",
         "city": "Portland",
         "state": "OR",
         "zip": "97201"
@@ -21,16 +21,16 @@
   "w2s": [
     {
       "occupation": "Analyst",
-      "income": 90000,
-      "medicareIncome": 90000,
-      "fedWithholding": 9000,
-      "ssWages": 90000,
-      "ssWithholding": 5580,
-      "medicareWithholding": 1305,
+      "income": 120000,
+      "medicareIncome": 120000,
+      "fedWithholding": 15000,
+      "ssWages": 120000,
+      "ssWithholding": 7440,
+      "medicareWithholding": 1740,
       "personRole": "PRIMARY",
       "state": "OR",
-      "stateWages": 90000,
-      "stateWithholding": 5000
+      "stateWages": 120000,
+      "stateWithholding": 8000
     }
   ],
   "f1099s": [],
@@ -50,11 +50,11 @@
   "individualRetirementArrangements": [],
   "itemizedDeductions": {
     "medicalAndDental": 0,
-    "stateAndLocalTaxes": 5000,
+    "stateAndLocalTaxes": 0,
     "isSalesTax": false,
     "stateAndLocalRealEstateTaxes": 6000,
     "stateAndLocalPropertyTaxes": 0,
-    "interest8a": 14000,
+    "interest8a": 18000,
     "interest8b": 0,
     "interest8c": 0,
     "interest8d": 0,
