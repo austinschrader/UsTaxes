@@ -1,0 +1,65 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Noor",
+      "lastName": "Haddad",
+      "ssid": "987651010",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1992-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "101 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": [
+      {
+        "firstName": "Lina",
+        "lastName": "Haddad",
+        "ssid": "987651011",
+        "role": "DEPENDENT",
+        "isBlind": false,
+        "dateOfBirth": "2022-06-15",
+        "relationship": "Daughter",
+        "qualifyingInfo": {
+          "numberOfMonths": 12,
+          "isStudent": false
+        }
+      }
+    ]
+  },
+  "w2s": [
+    {
+      "occupation": "Coordinator",
+      "income": 60000,
+      "medicareIncome": 60000,
+      "fedWithholding": 5800,
+      "ssWages": 60000,
+      "ssWithholding": 3720,
+      "medicareWithholding": 870,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 60000,
+      "stateWithholding": 3700
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": []
+}
