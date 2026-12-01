@@ -1,0 +1,51 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Rae",
+      "lastName": "Lindqvist",
+      "ssid": "987654464",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1984-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "64 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": [],
+  "selfEmployedIncome": [
+    {
+      "businessName": "Lindqvist Print Studio",
+      "personRole": "PRIMARY",
+      "grossReceipts": 48000,
+      "expenses": 3750
+    },
+    {
+      "businessName": "Rae's Dog Walking",
+      "personRole": "PRIMARY",
+      "grossReceipts": 11000,
+      "expenses": 1200
+    }
+  ]
+}
