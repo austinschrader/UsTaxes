@@ -1,0 +1,54 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Owen",
+      "lastName": "Hale",
+      "ssid": "9876545590",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1977-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "59 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [],
+  "f1099s": [
+    {
+      "payer": "Bench Bank",
+      "type": "INT",
+      "personRole": "PRIMARY",
+      "form": {
+        "income": 40000
+      }
+    }
+  ],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": [],
+  "selfEmployedIncome": [
+    {
+      "businessName": "Hale Repairs",
+      "personRole": "PRIMARY",
+      "grossReceipts": 9000,
+      "expenses": 0
+    }
+  ]
+}

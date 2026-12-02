@@ -1,0 +1,45 @@
+{
+  "taxPayer": {
+    "filingStatus": "S",
+    "primaryPerson": {
+      "firstName": "Mara",
+      "lastName": "Quill",
+      "ssid": "9876545580",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1977-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "58 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "dependents": []
+  },
+  "w2s": [],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": [],
+  "selfEmployedIncome": [
+    {
+      "businessName": "Quill Consulting",
+      "personRole": "PRIMARY",
+      "grossReceipts": 60000,
+      "expenses": 0
+    }
+  ]
+}
