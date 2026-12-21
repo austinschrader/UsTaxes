@@ -1,0 +1,95 @@
+{
+  "taxPayer": {
+    "filingStatus": "MFJ",
+    "primaryPerson": {
+      "firstName": "Dana",
+      "lastName": "Kessler",
+      "ssid": "987654620",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1961-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "62 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "spouse": {
+      "firstName": "Robin",
+      "lastName": "Kessler",
+      "ssid": "987654621",
+      "role": "SPOUSE",
+      "isBlind": false,
+      "dateOfBirth": "1962-06-15",
+      "isTaxpayerDependent": false
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Property manager",
+      "income": 10000,
+      "medicareIncome": 10000,
+      "fedWithholding": 400,
+      "ssWages": 10000,
+      "ssWithholding": 620,
+      "medicareWithholding": 145,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 10000,
+      "stateWithholding": 300
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [
+    {
+      "address": {
+        "address": "62 Alder St",
+        "city": "Beaverton",
+        "state": "OR",
+        "zip": "97005"
+      },
+      "rentalDays": 365,
+      "personalUseDays": 0,
+      "rentReceived": 20000,
+      "propertyType": "singleFamily",
+      "qualifiedJointVenture": false,
+      "expenses": {
+        "insurance": 1500,
+        "mortgage": 38000,
+        "repairs": 6000,
+        "taxes": 6500,
+        "depreciation": 18000
+      }
+    }
+  ],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": [],
+  "itemizedDeductions": {
+    "medicalAndDental": 3000,
+    "stateAndLocalTaxes": 300,
+    "isSalesTax": false,
+    "stateAndLocalRealEstateTaxes": 4000,
+    "stateAndLocalPropertyTaxes": 0,
+    "interest8a": 9000,
+    "interest8b": 0,
+    "interest8c": 0,
+    "interest8d": 0,
+    "investmentInterest": 0,
+    "charityCashCheck": 0,
+    "charityOther": 0
+  }
+}
