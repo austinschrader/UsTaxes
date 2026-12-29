@@ -1,0 +1,74 @@
+{
+  "taxPayer": {
+    "filingStatus": "MFJ",
+    "primaryPerson": {
+      "firstName": "Nora",
+      "lastName": "Castellan",
+      "ssid": "987654486",
+      "role": "PRIMARY",
+      "isBlind": false,
+      "dateOfBirth": "1979-06-15",
+      "isTaxpayerDependent": false,
+      "address": {
+        "address": "66 Bench Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201"
+      }
+    },
+    "spouse": {
+      "firstName": "Theo",
+      "lastName": "Castellan",
+      "ssid": "987654487",
+      "role": "SPOUSE",
+      "isBlind": false,
+      "dateOfBirth": "1981-06-15",
+      "isTaxpayerDependent": false
+    },
+    "dependents": []
+  },
+  "w2s": [
+    {
+      "occupation": "Engineering Manager",
+      "income": 150000,
+      "medicareIncome": 150000,
+      "fedWithholding": 24000,
+      "ssWages": 150000,
+      "ssWithholding": 9300,
+      "medicareWithholding": 2175,
+      "personRole": "PRIMARY",
+      "state": "OR",
+      "stateWages": 150000,
+      "stateWithholding": 11000
+    }
+  ],
+  "f1099s": [],
+  "estimatedTaxes": [],
+  "realEstate": [],
+  "questions": {},
+  "f1098es": [],
+  "f3921s": [],
+  "scheduleK1Form1065s": [],
+  "stateResidencies": [
+    {
+      "state": "OR"
+    }
+  ],
+  "healthSavingsAccounts": [],
+  "credits": [],
+  "individualRetirementArrangements": [],
+  "selfEmployedIncome": [
+    {
+      "businessName": "Castellan Design",
+      "personRole": "PRIMARY",
+      "grossReceipts": 40000,
+      "expenses": 2000
+    },
+    {
+      "businessName": "Theo's Woodshop",
+      "personRole": "SPOUSE",
+      "grossReceipts": 52000,
+      "expenses": 6000
+    }
+  ]
+}
